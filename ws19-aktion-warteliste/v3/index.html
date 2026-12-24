@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>V3.0 · Kompakt &amp; Direkt · Warteliste Deutschlands älteste Firmen-Website | PROJEKT EX</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Formular springen</a>
+
+<header class="c-top">
+  <a class="c-brand" href="../">PROJEKT <b>EX</b></a>
+  <nav class="c-nav" aria-label="Vorschau-Navigation">
+    <a href="../">Übersicht</a>
+    <a href="../v1/">V1.0</a>
+    <a href="../v2/">V2.0</a>
+    <a href="./" aria-current="page">V3.0</a>
+  </nav>
+  <span class="c-tag">V3.0 · KOMPAKT</span>
+</header>
+
+<main id="main" class="c-wrap">
+  <section class="c-split" aria-labelledby="v3-h1">
+    <div class="c-left">
+      <span class="c-eyebrow">Aktionsstart: 12. Januar 2027</span>
+      <h1 id="v3-h1">Gesucht: Deutschlands älteste Firmen-Website.</h1>
+      <p class="c-lead">Ab 12. Januar 2027 suchen wir die Website, die am dringendsten ein Update braucht. Der Gewinner bekommt einen kostenlosen Relaunch. Jetzt vormerken und als Erste:r erfahren, wann es losgeht.</p>
+
+      <ul class="c-list">
+        <li><span class="chk" aria-hidden="true">✓</span><span>Kostenloser Website-Relaunch für den Gewinner-Betrieb</span></li>
+        <li><span class="chk" aria-hidden="true">✓</span><span>Ehrliche Kurz-Einschätzung für alle Teilnehmer</span></li>
+        <li><span class="chk" aria-hidden="true">✓</span><span>Nur für Firmen und Selbstständige mit Sitz in Deutschland</span></li>
+      </ul>
+
+      <p class="c-proof"><strong>Kein Aufwand heute:</strong> Du musst jetzt noch keine Screenshots hochladen. Wir schicken dir am 12.01.2027 einfach den direkten Link zum Start.</p>
+    </div>
+
+    <aside class="c-panel" aria-labelledby="v3-form-h">
+      <div class="c-panel-top">
+        <h2 id="v3-form-h">Direkt auf die Warteliste</h2>
+        <span>Dauert 30 Sekunden</span>
+      </div>
+
+      <form action="/warteliste.php" method="post" novalidate data-wl-form data-live-endpoint="standby">
+        <input type="hidden" name="version" value="V3.0">
+        <input type="hidden" name="ts" value="">
+        <div class="wl-hp" aria-hidden="true">
+          <label for="wl-hp-v3">Bitte frei lassen</label>
+          <input id="wl-hp-v3" name="hp_feld" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="c-row2">
+          <div class="c-field">
+            <label for="wl-name">Name *</label>
+            <input id="wl-name" name="name" type="text" autocomplete="name" required placeholder="Thomas Klein">
+            <span class="wl-err" data-err-for="name" role="alert"></span>
+          </div>
+
+          <div class="c-field">
+            <label for="wl-firma">Firma *</label>
+            <input id="wl-firma" name="firma" type="text" autocomplete="organization" required placeholder="Klein Elektro GmbH">
+            <span class="wl-err" data-err-for="firma" role="alert"></span>
+          </div>
+        </div>
+
+        <div class="c-field">
+          <label for="wl-email">E-Mail *</label>
+          <input id="wl-email" name="email" type="email" autocomplete="email" required placeholder="t.klein@klein-elektro.de">
+          <span class="wl-err" data-err-for="email" role="alert"></span>
+        </div>
+
+        <div class="c-field">
+          <label for="wl-website">Aktuelle Website-URL (optional)</label>
+          <input id="wl-website" name="website" type="url" autocomplete="url" placeholder="https://www.mein-betrieb.de">
+          <span class="wl-err" data-err-for="website" role="alert"></span>
+        </div>
+
+        <div class="c-checks">
+          <label class="c-check" for="wl-doi">
+            <input id="wl-doi" name="warteliste_doi" type="checkbox" required>
+            <span>Ja, bitte informiert mich per E-Mail (Double-Opt-In) zum Start der Aktion am 12.01.2027. Die Datenschutzhinweise habe ich zur Kenntnis genommen.*</span>
+          </label>
+          <span class="wl-err" data-err-for="warteliste_doi" role="alert"></span>
+
+          <label class="c-check c-check-opt" for="wl-werbung">
+            <input id="wl-werbung" name="werbung_einwilligung" type="checkbox">
+            <span>Optional: Ja, PROJEKT EX darf mich per E-Mail über Website-Aktionen und Angebote informieren. Abmeldung jederzeit über den Link in jeder Mail. <em>(Bestätigung per Double-Opt-In-Mail — Warteliste funktioniert auch ohne.)</em></span>
+          </label>
+        </div>
+
+        <button class="c-submit" type="submit">Auf die Warteliste →</button>
+
+        <div class="wl-status" data-wl-status role="status" aria-live="polite" hidden></div>
+
+        <p class="c-privacy">
+          Wir nutzen deine Daten nur, um dich über den Start der Aktion zu informieren (Art. 6 Abs. 1 lit. b DSGVO) und – falls optional angekreuzt – für Werbe-Mails (Art. 6 Abs. 1 lit. a DSGVO). Löschung jederzeit per Mail an <a href="mailto:info@projektex.de">info@projektex.de</a>. Mehr in der <a href="https://projektex.de/datenschutz" target="_blank" rel="noopener">Datenschutzerklärung</a> und im <a href="https://projektex.de/impressum" target="_blank" rel="noopener">Impressum</a>.
+        </p>
+      </form>
+    </aside>
+  </section>
+
+  <ol class="c-steps" aria-label="Ablauf in drei Schritten">
+    <li>
+      <span class="n">Schritt 01 · Heute</span>
+      <h3>Vormerken</h3>
+      <p>Kurz eintragen und die Double-Opt-In-Mail bestätigen. Unverbindlich und kostenlos.</p>
+    </li>
+    <li>
+      <span class="n">Schritt 02 · 12.01.2027</span>
+      <h3>Start-Mail erhalten</h3>
+      <p>Du bekommst als Erste:r den Link zur Aktionsseite mit allen Regeln und dem Einsendeformular.</p>
+    </li>
+    <li>
+      <span class="n">Schritt 03 · Januar/Februar</span>
+      <h3>Einschätzung oder Relaunch</h3>
+      <p>Jeder Betrieb erhält eine ehrliche Kurz-Einschätzung — der Gewinner einen kostenlosen Relaunch.</p>
+    </li>
+  </ol>
+
+  <section class="c-obj" aria-label="Kurze Antworten auf häufige Einwände">
+    <article>
+      <h3>Ist das wirklich kostenlos?</h3>
+      <p>Ja. Die Warteliste ist unverbindlich, und der Relaunch für den Gewinner-Betrieb ist kostenlos. Die verbindlichen Teilnahmebedingungen erscheinen am 12.01.2027.</p>
+    </article>
+    <article>
+      <h3>Wird unsere Seite ungefragt gezeigt?</h3>
+      <p>Nein. Eine öffentliche Nennung oder ein Vorher-Nachher-Vergleich passiert nur, wenn der Betrieb dem später ausdrücklich schriftlich zustimmt.</p>
+    </article>
+    <article>
+      <h3>Bekomme ich danach Werbemails?</h3>
+      <p>Nur wenn du die zweite, optionale Checkbox aktiv ankreuzt und per Double-Opt-In bestätigst. Ohne Haken senden wir dir ausschließlich die Start-Info.</p>
+    </article>
+  </section>
+
+  <aside class="c-legal" aria-label="Rechtlicher Hinweis">
+    <p><strong>Veranstalter:</strong> Engelstränen UG (haftungsbeschränkt) i. G. (Marke PROJEKT EX), Gothaerstr. 31, 40880 Ratingen. B2B-Aktion nur für Unternehmen und Selbstständige mit Sitz in Deutschland (volljährig). Keine Barauszahlung, Rechtsweg für die Gewinnerermittlung ausgeschlossen. Keine Verbindung zu Instagram, Meta oder TikTok.</p>
+  </aside>
+</main>
+
+<footer class="c-foot">
+  <span>© 2026 PROJEKT EX · Engelstränen UG (haftungsbeschränkt) i. G.</span>
+  <nav aria-label="Rechtliches">
+    <a href="https://projektex.de/impressum" target="_blank" rel="noopener">Impressum</a>
+    <a href="https://projektex.de/datenschutz" target="_blank" rel="noopener">Datenschutz</a>
+  </nav>
+</footer>
+
+<script src="../shared/warteliste.js" defer></script>
+</body>
+</html>
