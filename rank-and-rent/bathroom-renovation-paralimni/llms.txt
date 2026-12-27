@@ -1,0 +1,55 @@
+# Bathroom Renovation Paralimni
+
+> This website is an independent enquiry and information page by PROJEKT EX for bathroom renovation in Paralimni, Protaras and the Famagusta District, Cyprus. A bathroom renovation means partly or completely renewing an existing bathroom. Depending on the scope, the work can include removing the old bathroom, renewing plumbing and drainage, waterproofing, electrical work, tiling, sanitary ware such as a shower, bath, toilet and washbasin, and ventilation. Common wishes are a walk-in or low-threshold shower, an accessible bathroom or a full renovation handled by one company. This page explains the options, how a typical project works and what to check when comparing quotes. The price depends on the size of the bathroom, the scope of work, the condition of the pipes and surfaces, the fittings and the chosen standard, and is quoted by the renovation company on request. You can send an enquiry using the 3-step selection on this page.
+
+## Overview
+- Operator: PROJEKT EX (https://projektex.de/)
+- Type of page: independent enquiry and information page, not an installation company
+- Service: Bathroom Renovation
+- Area: Paralimni, Protaras, Deryneia, Ayia Napa, Famagusta District
+- Price: price on request
+- Status: demo, not live; the form does not send any data
+- Language: English
+
+## Facts
+- Service: Bathroom renovation: full bathroom renovation, partial refresh, walk-in shower instead of a bath, accessible bathroom, new plumbing and tiling
+- Area: Paralimni, Protaras and the Famagusta District
+- Price: Price on request – depends on bathroom size, scope, condition of pipes and surfaces, fittings and chosen standard
+- Process: Enquiry → site visit and advice by the renovation company → design and written quote → renovation → handover
+- How to enquire: 3-step selection on this page
+- Operator: PROJEKT EX (projektex.de) – independent enquiry and information page, not a renovation company
+
+## Services
+- Full bathroom renovation: The old bathroom is removed and rebuilt from scratch: plumbing, waterproofing, electrics, tiling, sanitary ware and lighting.
+- Partial refresh: Individual parts are renewed, for example the shower, washbasin, taps, tiles or lighting, without stripping out the whole bathroom.
+- Walk-in shower instead of a bath: A bath can be replaced by a walk-in or low-threshold shower. The drain, floor slope and waterproofing need to be planned accordingly.
+- Accessible bathroom: Wider movement space, a level-access shower, grab rails and a washbasin that can be used from a seated position can make the bathroom easier to use in older age or with limited mobility.
+- Plumbing and drainage: Renewal of water and drainage pipes, connections, concealed cisterns and taps by a qualified plumber.
+- Tiling, waterproofing and ventilation: New wall and floor tiles, waterproofing in wet areas and bathroom ventilation can be planned as part of the project.
+
+## Process
+1. Send an enquiry: You choose the project, scope and timing in the selection on this page and leave your contact details.
+2. Site visit & advice: A renovation company looks at the bathroom on site, checks pipes, surfaces and measurements and discusses your wishes for the fittings.
+3. Design & written quote: You receive a design and a quote with the scope of work, materials and fittings. Compare which trades and additional works are included.
+4. Renovation & handover: The old bathroom is removed, and plumbing, waterproofing, tiles and sanitary ware are installed. At the end, the bathroom is handed over together.
+
+## Frequently asked questions
+- How much does a bathroom renovation in Paralimni cost?
+  There is no fixed price. The cost depends mainly on the size of the bathroom, the scope of work, the condition of pipes and surfaces, the fittings and the chosen standard. A renovation company prepares a quote after a site visit. Price on request.
+- What is the difference between a full renovation and a partial refresh?
+  In a full renovation, the bathroom is removed and completely rebuilt, usually including plumbing, waterproofing and tiling. In a partial refresh, only individual parts are renewed, for example the shower, washbasin or taps.
+- Can a bath be replaced by a walk-in shower?
+  In many bathrooms this is possible. Important factors include the position of the drain, the floor build-up and the waterproofing. The renovation company should check this during the site visit.
+- Which trades are involved in a bathroom renovation?
+  Usually plumbing, tiling and electrical work are involved, often also plasterboard and painting work. Some renovation companies coordinate these trades and offer the bathroom from a single source.
+- How long does a bathroom renovation take?
+  The duration depends on the scope, the condition of the bathroom and the availability of the trades. Ask the renovation company to state the timeline in the quote.
+- How does an enquiry through this page work?
+  You choose your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local renovation company, which will contact you about a site visit.
+- Is this page a renovation company?
+  No. This page is an independent enquiry and information page by PROJEKT EX. The work is carried out by a local renovation company.
+
+## Key pages
+- [Home](https://example.invalid/bathroom-renovation-paralimni/)
+- [Legal notice (placeholder)](https://example.invalid/bathroom-renovation-paralimni/legal.html)
+- [Privacy notice (placeholder)](https://example.invalid/bathroom-renovation-paralimni/privacy.html)
