@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Princessa Vera Hotel Apartments — Paphos, Cyprus</title>
+  <meta name="description" content="Sunlit courtyard residences 300m from Lighthouse Beach in Kato Paphos, Cyprus.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="top">
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Princessa Vera Hotel Apartments">
+        <span class="brand-logo-plate">
+          <img src="assets/img/original-logo.png" alt="Princessa Vera Hotel Apartments" class="brand-logo-img">
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" data-i18n="nav.home" class="is-active">Home</a>
+        <a href="suites.html" data-i18n="nav.suites" class="">Suites</a>
+        <a href="courtyard.html" data-i18n="nav.courtyard" class="">Courtyard</a>
+        <a href="dining.html" data-i18n="nav.dining" class="">Dining &amp; Pools</a>
+        <a href="booking.html" data-i18n="nav.booking" class="">Direct Booking</a>
+        <a href="contact.html" data-i18n="nav.contact" class="">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="el" aria-pressed="false">ΕΛ</button>
+        </div>
+        <a href="booking.html" class="btn-header" data-i18n="nav.reserve">Reserve</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <img src="assets/img/original-logo.png" alt="Princessa Vera Hotel Apartments" style="height:32px;width:auto;">
+        <button type="button" id="mobileDrawerClose" aria-label="Close menu" style="background:none;border:1px solid var(--hairline-strong);width:36px;height:36px;cursor:pointer;">✕</button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="index.html" data-i18n="nav.home" class="is-active">Home</a>
+        <a href="suites.html" data-i18n="nav.suites" class="">Suites</a>
+        <a href="courtyard.html" data-i18n="nav.courtyard" class="">Courtyard</a>
+        <a href="dining.html" data-i18n="nav.dining" class="">Dining &amp; Pools</a>
+        <a href="booking.html" data-i18n="nav.booking" class="">Direct Booking</a>
+        <a href="contact.html" data-i18n="nav.contact" class="">Contact</a>
+        <a href="legal.html" data-i18n="nav.legal" class="">Legal &amp; Privacy</a>
+      </nav>
+      <a href="booking.html" class="btn-hero-primary" style="text-align:center;" data-i18n="nav.reserve">Reserve</a>
+    </div>
+  </div>
+  <main>
+<section class="hero" aria-label="Princessa Vera Courtyard">
+      <div class="hero-media">
+        <img src="assets/img/courtyard-golden.jpg" alt="Princessa Vera whitewashed Mediterranean courtyard and sunlit pool in Paphos" class="hero-fallback" width="1600" height="900">
+        <canvas id="heroWebgl" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-editorial">
+          <p class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow">17 Tombs of the Kings Road · Paphos, Cyprus</p>
+          <h1 class="hero-title" data-i18n="hero.title">Sunlit Courtyard<br>Living by the Sea.</h1>
+          <p class="hero-lead" data-i18n="hero.lead">Seventy whitewashed studios and one-bedroom apartments arranged around two tranquil pools — five minutes on foot from Lighthouse Beach.</p>
+        </div>
+
+        <!-- Sleek Translucent Direct-Booking Bar -->
+        <form class="hero-booking-bar" id="heroBookingForm" autocomplete="off">
+          <div class="hb-field">
+            <label for="heroCheckin" data-i18n="booking.checkin">Check-in</label>
+            <input type="date" id="heroCheckin" name="checkin" required>
+          </div>
+          <div class="hb-field">
+            <label for="heroCheckout" data-i18n="booking.checkout">Check-out</label>
+            <input type="date" id="heroCheckout" name="checkout" required>
+          </div>
+          <div class="hb-field">
+            <label for="heroGuests" data-i18n="booking.guests">Guests</label>
+            <select id="heroGuests" name="guests">
+              <option value="1" data-i18n="guests.1">1 Adult</option>
+              <option value="2" selected data-i18n="guests.2">2 Adults</option>
+              <option value="3" data-i18n="guests.3">2 Adults, 1 Child</option>
+              <option value="4" data-i18n="guests.4">2 Adults, 2 Children</option>
+            </select>
+          </div>
+          <div class="hb-field">
+            <label for="heroSuite" data-i18n="booking.residence">Residence</label>
+            <select id="heroSuite" name="suite">
+              <option value="standard" data-i18n="suite.standard.short">Standard Studio · 22 m²</option>
+              <option value="superior" selected data-i18n="suite.superior.short">Superior Studio · 25 m²</option>
+              <option value="apartment" data-i18n="suite.apartment.short">One Bedroom Apt · 35 m²</option>
+            </select>
+          </div>
+          <button type="submit" class="hb-submit" data-i18n="hero.check">Check Availability</button>
+        </form>
+      </div>
+    </section>
+<section class="statement-section">
+      <div class="container">
+        <div class="statement-grid">
+          <div class="statement-left hf-reveal">
+            <p class="eyebrow" data-i18n="statement.eyebrow">The Property</p>
+            <h2 class="section-title" data-i18n="statement.title">Cypriot limestone light, calm courtyard geometry, and the harbour within reach.</h2>
+          </div>
+          <div class="statement-right hf-reveal">
+            <p class="editorial-copy" data-i18n="statement.copy">Framed around a sheltered U-shaped courtyard with arched balconies and swaying palms, Princessa Vera balances unhurried resort calm with direct walking access to Paphos’s ancient coastline, Lighthouse Beach, and the fishing harbour.</p>
+          </div>
+        </div>
+
+        <div class="metrics-strip hf-reveal">
+          <div class="metric-item">
+            <span class="metric-value">70</span>
+            <span class="metric-label" data-i18n="metrics.rooms">Studios &amp; Apartments</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">2</span>
+            <span class="metric-label" data-i18n="metrics.pools">Outdoor Pools &amp; Kids’ Pool</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">5 min</span>
+            <span class="metric-label" data-i18n="metrics.beach">Walk to Lighthouse Beach</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">24h</span>
+            <span class="metric-label" data-i18n="metrics.reception">Direct Reception &amp; Parking</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <section class="showreel-section" id="showreel">
+    <div class="container">
+      <div class="showreel-head hf-reveal">
+        <div>
+          <p class="eyebrow" data-i18n="showreel.eyebrow">CINEMATIC OVERVIEW · PAPHOS</p>
+          <h2 class="section-title" data-i18n="showreel.title">Inside Princessa Vera Hotel Apartments</h2>
+        </div>
+        <p style="max-width:460px;margin:0;color:var(--muted);" data-i18n="showreel.lead">Sunlit courtyard architecture, three calm residence categories and direct 24h reception hospitality — 300 metres from Lighthouse Beach.</p>
+      </div>
+      <div class="showreel-frame hf-reveal">
+        <video autoplay muted loop playsinline controls preload="metadata" poster="assets/video/showreel-poster.jpg">
+          <source src="assets/video/showreel.mp4" type="video/mp4">
+        </video>
+        <div class="showreel-meta">
+          <span>Princessa Vera Showreel · 1280×720 H.264</span>
+          <span>Kato Paphos · Cyprus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section style="padding:clamp(64px,7vw,96px) 0;">
+    <div class="container">
+      <p class="eyebrow">EXPLORE THE PROPERTY</p>
+      <h2 class="section-title">Designed for Calm Stays in Kato Paphos</h2>
+      <div class="teaser-grid">
+        <a href="suites.html" class="teaser-card hf-reveal">
+          <img src="assets/img/superior-studio.jpg" alt="Superior Studio at Princessa Vera" loading="lazy">
+          <div class="teaser-card-body">
+            <h3>Suites &amp; Residences</h3>
+            <p>Standard Studios (22 m²), Superior Studios (25 m²) and One-Bedroom Apartments (35 m²) with private balconies.</p>
+            <span class="teaser-link">View all suites →</span>
+          </div>
+        </a>
+        <a href="courtyard.html" class="teaser-card hf-reveal">
+          <img src="assets/img/courtyard-golden.jpg" alt="Courtyard Golden Hour" loading="lazy">
+          <div class="teaser-card-body">
+            <h3>Courtyard &amp; Daylight Stage</h3>
+            <p>Interactive architectural daylight view across Morning, Golden Hour, Blue Hour and Sea Suite perspectives.</p>
+            <span class="teaser-link">Open interactive stage →</span>
+          </div>
+        </a>
+        <a href="dining.html" class="teaser-card hf-reveal">
+          <img src="assets/img/namos-dining.jpg" alt="Namos Restaurant Dining" loading="lazy">
+          <div class="teaser-card-body">
+            <h3>Dining &amp; Poolside Lounge</h3>
+            <p>Sunlit breakfast tables at Namos Restaurant and relaxed evening cocktails at Harley's Lounge Bar.</p>
+            <span class="teaser-link">Explore dining →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+<section class="booking-section" id="booking">
+      <div class="container">
+        <div class="section-header-split hf-reveal">
+          <div>
+            <p class="eyebrow" data-i18n="booking.eyebrow">Direct Reservation · Zero Commission</p>
+            <h2 class="section-title" data-i18n="booking.title">Reserve Directly with<br>Our 24h Reception.</h2>
+          </div>
+          <p class="section-intro" data-i18n="booking.intro">Configure your stay, preferred view, and board basis directly on the hotel website. Our Paphos reception confirms live availability and direct-booking rates without intermediary fees.</p>
+        </div>
+
+        <div class="booking-layout hf-reveal">
+          <!-- Left Configurator -->
+          <div class="booking-config">
+            <!-- Dates & Nights -->
+            <div class="config-block">
+              <div class="config-block-head">
+                
+                <h3 data-i18n="booking.step1">Stay Dates &amp; Occupancy</h3>
+                <span class="nights-pill" id="nightsBadge">5 Nights</span>
+              </div>
+
+              <div class="date-row">
+                <div class="field-group">
+                  <label for="bkCheckin" data-i18n="booking.checkin">Check-in</label>
+                  <input type="date" id="bkCheckin" required>
+                </div>
+                <div class="field-group">
+                  <label for="bkCheckout" data-i18n="booking.checkout">Check-out</label>
+                  <input type="date" id="bkCheckout" required>
+                </div>
+              </div>
+
+              <div class="stepper-row">
+                <div class="stepper-box">
+                  <span class="stepper-label" data-i18n="booking.adults">Adults</span>
+                  <div class="stepper-ctrl">
+                    <button type="button" class="step-btn" data-step="adults" data-delta="-1" aria-label="Decrease adults">−</button>
+                    <span id="valAdults" class="step-val">2</span>
+                    <button type="button" class="step-btn" data-step="adults" data-delta="1" aria-label="Increase adults">+</button>
+                  </div>
+                </div>
+                <div class="stepper-box">
+                  <span class="stepper-label" data-i18n="booking.children">Children</span>
+                  <div class="stepper-ctrl">
+                    <button type="button" class="step-btn" data-step="children" data-delta="-1" aria-label="Decrease children">−</button>
+                    <span id="valChildren" class="step-val">0</span>
+                    <button type="button" class="step-btn" data-step="children" data-delta="1" aria-label="Increase children">+</button>
+                  </div>
+                </div>
+                <div class="stepper-box">
+                  <span class="stepper-label" data-i18n="booking.rooms">Residences</span>
+                  <div class="stepper-ctrl">
+                    <button type="button" class="step-btn" data-step="rooms" data-delta="-1" aria-label="Decrease rooms">−</button>
+                    <span id="valRooms" class="step-val">1</span>
+                    <button type="button" class="step-btn" data-step="rooms" data-delta="1" aria-label="Increase rooms">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Suite Selector -->
+            <div class="config-block">
+              <div class="config-block-head">
+                
+                <h3 data-i18n="booking.step2">Select Residence</h3>
+              </div>
+              <div class="suite-selector-list" role="radiogroup" aria-label="Residence category">
+                <button type="button" class="suite-option" data-suite-opt="standard" role="radio" aria-checked="false">
+                  <img src="assets/img/standard-studio.jpg" alt="" class="suite-opt-thumb">
+                  <div class="suite-opt-info">
+                    <span class="suite-opt-name" data-i18n="suite.standard.name">Standard Studio</span>
+                    <span class="suite-opt-meta">22 m² · <span data-i18n="suite.standard.views">Inland &amp; Pool View</span></span>
+                  </div>
+                  <span class="suite-opt-check" aria-hidden="true"></span>
+                </button>
+
+                <button type="button" class="suite-option is-selected" data-suite-opt="superior" role="radio" aria-checked="true">
+                  <img src="assets/img/superior-studio.jpg" alt="" class="suite-opt-thumb">
+                  <div class="suite-opt-info">
+                    <span class="suite-opt-name" data-i18n="suite.superior.name">Superior Studio</span>
+                    <span class="suite-opt-meta">25 m² · <span data-i18n="suite.superior.views">Sea, Pool &amp; Inland View</span></span>
+                  </div>
+                  <span class="suite-opt-check" aria-hidden="true"></span>
+                </button>
+
+                <button type="button" class="suite-option" data-suite-opt="apartment" role="radio" aria-checked="false">
+                  <img src="assets/img/one-bedroom-apt.jpg" alt="" class="suite-opt-thumb">
+                  <div class="suite-opt-info">
+                    <span class="suite-opt-name" data-i18n="suite.apartment.name">One Bedroom Apartment</span>
+                    <span class="suite-opt-meta">35 m² · <span data-i18n="suite.apartment.views">Sea, Pool &amp; Inland View</span></span>
+                  </div>
+                  <span class="suite-opt-check" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- View & Meal Plan -->
+            <div class="config-block">
+              <div class="config-block-head">
+                
+                <h3 data-i18n="booking.step3">View &amp; Board Basis</h3>
+              </div>
+
+              <div class="option-group">
+                <span class="option-label" data-i18n="booking.viewPref">Preferred Aspect</span>
+                <div class="segment-row" id="viewOptions">
+                  <button type="button" class="seg-btn is-selected" data-view="sea" data-i18n="view.sea">Sea View</button>
+                  <button type="button" class="seg-btn" data-view="pool" data-i18n="view.pool">Pool View</button>
+                  <button type="button" class="seg-btn" data-view="inland" data-i18n="view.inland">Inland View</button>
+                </div>
+              </div>
+
+              <div class="option-group">
+                <span class="option-label" data-i18n="booking.boardPref">Board Basis</span>
+                <div class="segment-row segment-row-4" id="boardOptions">
+                  <button type="button" class="seg-btn" data-board="ro" data-i18n="board.ro">Room Only (RO)</button>
+                  <button type="button" class="seg-btn is-selected" data-board="bb" data-i18n="board.bb">Bed &amp; Breakfast (BB)</button>
+                  <button type="button" class="seg-btn" data-board="hb" data-i18n="board.hb">Half Board (HB)</button>
+                  <button type="button" class="seg-btn" data-board="ai" data-i18n="board.ai">All Inclusive (AI)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Reservation Ledger -->
+          <aside class="booking-ledger" aria-label="Reservation Summary">
+            <div class="ledger-photo-wrap">
+              <img src="assets/img/superior-studio.jpg" alt="Selected residence preview" id="ledgerPhoto">
+              <span class="ledger-tag" id="ledgerSuiteTag">Superior Studio · 25 m²</span>
+            </div>
+
+            <div class="ledger-body">
+              <p class="eyebrow" data-i18n="ledger.eyebrow">Direct Stay Summary</p>
+              <dl class="ledger-list">
+                <div class="ledger-row">
+                  <dt data-i18n="ledger.dates">Dates</dt>
+                  <dd id="sumDates">2027-05-14 → 2027-05-19</dd>
+                </div>
+                <div class="ledger-row">
+                  <dt data-i18n="ledger.duration">Duration</dt>
+                  <dd id="sumNights">5 Nights</dd>
+                </div>
+                <div class="ledger-row">
+                  <dt data-i18n="ledger.occupancy">Occupancy</dt>
+                  <dd id="sumOccupancy">2 Adults · 1 Residence</dd>
+                </div>
+                <div class="ledger-row">
+                  <dt data-i18n="ledger.aspect">Aspect</dt>
+                  <dd id="sumView">Sea View</dd>
+                </div>
+                <div class="ledger-row">
+                  <dt data-i18n="ledger.board">Board Basis</dt>
+                  <dd id="sumBoard">Bed &amp; Breakfast (BB)</dd>
+                </div>
+              </dl>
+
+              <div class="ledger-rate">
+                <span class="rate-status-dot" aria-hidden="true"></span>
+                <div>
+                  <strong data-i18n="ledger.rateTitle">Direct Rate on Request</strong>
+                  <span data-i18n="ledger.rateSub">Confirmed directly by our 24h Paphos reception · No booking commission</span>
+                </div>
+              </div>
+
+              <form id="directBookingForm" class="ledger-form">
+                <div class="ledger-inputs">
+                  <div class="field-group">
+                    <label for="guestName" data-i18n="booking.guestName">Guest Name</label>
+                    <input type="text" id="guestName" placeholder="Elena Papadopoulos" required>
+                  </div>
+                  <div class="field-group">
+                    <label for="guestEmail" data-i18n="booking.guestEmail">Email Address</label>
+                    <input type="email" id="guestEmail" placeholder="elena@example.com" required>
+                  </div>
+                </div>
+                <button type="submit" class="btn-primary-luxury" data-i18n="booking.submit">Request Direct Confirmation</button>
+              </form>
+
+              <div class="booking-confirmation" id="bookingConfirmation" hidden>
+                <p class="confirm-kicker" data-i18n="confirm.kicker">Direct Request Prepared (Demo)</p>
+                <p class="confirm-ref" id="confirmRef">PVH-2027-4812</p>
+                <p class="confirm-note" id="confirmNote" data-i18n="confirm.note">Your tailored direct reservation summary is ready for Princessa Vera’s 24-hour reception at info@princessaverahotel.com. In this interactive preview, no live email is sent.</p>
+                <button type="button" class="text-link" id="resetBookingBtn" data-i18n="confirm.modify">Modify Reservation Details →</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/original-logo.png" alt="Princessa Vera Hotel Apartments" style="height:38px;width:auto;margin-bottom:10px;">
+        <span class="footer-address">17, Tombs of the Kings Road · 8045 Pafos, Cyprus · Tel. +357 26 600 100 · info@princessaverahotel.com</span>
+      </div>
+      <div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="suites.html">Suites</a>
+          <a href="courtyard.html">Courtyard &amp; 3D</a>
+          <a href="dining.html">Dining &amp; Pools</a>
+          <a href="booking.html">Direct Booking</a>
+          <a href="contact.html">Contact</a>
+          <a href="legal.html">Legal &amp; Privacy</a>
+        </div>
+        <div class="footer-note" style="margin-top:12px;">
+          <span data-i18n="footer.preview">Non-public luxury website concept with WebGL atmosphere &amp; direct booking — prepared by PROJEKT EX</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script type="module" src="assets/js/hero-webgl.js"></script>
+  <script src="assets/js/motion.js"></script>
+</body>
+</html>

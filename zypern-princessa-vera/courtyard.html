@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Courtyard & Daylight Stage — Princessa Vera Hotel Apartments</title>
+  <meta name="description" content="Interactive courtyard daylight stage and cinematic showreel in Kato Paphos.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="top" class="subpage">
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Princessa Vera Hotel Apartments">
+        <span class="brand-logo-plate">
+          <img src="assets/img/original-logo.png" alt="Princessa Vera Hotel Apartments" class="brand-logo-img">
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" data-i18n="nav.home" class="">Home</a>
+        <a href="suites.html" data-i18n="nav.suites" class="">Suites</a>
+        <a href="courtyard.html" data-i18n="nav.courtyard" class="is-active">Courtyard</a>
+        <a href="dining.html" data-i18n="nav.dining" class="">Dining &amp; Pools</a>
+        <a href="booking.html" data-i18n="nav.booking" class="">Direct Booking</a>
+        <a href="contact.html" data-i18n="nav.contact" class="">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="el" aria-pressed="false">ΕΛ</button>
+        </div>
+        <a href="booking.html" class="btn-header" data-i18n="nav.reserve">Reserve</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <img src="assets/img/original-logo.png" alt="Princessa Vera Hotel Apartments" style="height:32px;width:auto;">
+        <button type="button" id="mobileDrawerClose" aria-label="Close menu" style="background:none;border:1px solid var(--hairline-strong);width:36px;height:36px;cursor:pointer;">✕</button>
+      </div>
+      <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+        <a href="index.html" data-i18n="nav.home" class="">Home</a>
+        <a href="suites.html" data-i18n="nav.suites" class="">Suites</a>
+        <a href="courtyard.html" data-i18n="nav.courtyard" class="is-active">Courtyard</a>
+        <a href="dining.html" data-i18n="nav.dining" class="">Dining &amp; Pools</a>
+        <a href="booking.html" data-i18n="nav.booking" class="">Direct Booking</a>
+        <a href="contact.html" data-i18n="nav.contact" class="">Contact</a>
+        <a href="legal.html" data-i18n="nav.legal" class="">Legal &amp; Privacy</a>
+      </nav>
+      <a href="booking.html" class="btn-hero-primary" style="text-align:center;" data-i18n="nav.reserve">Reserve</a>
+    </div>
+  </div>
+  <main>
+<section class="subpage-hero"><div class="container"><p class="eyebrow">ARCHITECTURE &amp; LIGHT · 3D STAGE</p><h1>Courtyard, Pool &amp; Daylight Experience</h1><p class="subpage-lead">Experience how Mediterranean daylight moves across our U-shaped courtyard wings — from bright morning poolside sun to golden hour and twilight ambience.</p></div></section>
+<section class="spatial-section" id="courtyard">
+      <div class="container">
+        <div class="section-header-split hf-reveal">
+          <div>
+            <p class="eyebrow" data-i18n="spatial.eyebrow">Interactive Light &amp; Architecture</p>
+            <h2 class="section-title" data-i18n="spatial.title">Experience the Courtyard<br>Through the Day.</h2>
+          </div>
+          <p class="section-intro" data-i18n="spatial.intro">Move across the canvas or shift the Mediterranean light — from crisp morning limestone to twilight lantern reflections — and inspect each residence wing directly on the architectural plan.</p>
+        </div>
+
+        <div class="spatial-stage-wrap hf-reveal">
+          <!-- WebGL Full-Bleed Architectural Light Stage -->
+          <div class="spatial-viewport" id="spatialViewport">
+            <img src="assets/img/courtyard-golden.jpg" alt="Princessa Vera courtyard architectural view" class="spatial-fallback" id="spatialFallback">
+            <canvas id="spatialWebgl" class="spatial-canvas" aria-hidden="true"></canvas>
+
+            <!-- Top-left Subtle Caption -->
+            <div class="spatial-badge">
+              <span class="spatial-dot" aria-hidden="true"></span>
+              <span id="spatialSceneLabel" data-i18n="spatial.scene.golden">Golden Hour · Central Courtyard &amp; Pool</span>
+            </div>
+
+            <!-- Top-right Daylight Controls -->
+            <div class="daylight-controls" role="tablist" aria-label="Daylight and view modes">
+              <button type="button" class="daylight-btn" data-scene="morning" role="tab" aria-selected="false" data-i18n="spatial.morning">Morning</button>
+              <button type="button" class="daylight-btn is-active" data-scene="golden" role="tab" aria-selected="true" data-i18n="spatial.golden">Golden Hour</button>
+              <button type="button" class="daylight-btn" data-scene="twilight" role="tab" aria-selected="false" data-i18n="spatial.twilight">Blue Hour</button>
+              <button type="button" class="daylight-btn" data-scene="suite" role="tab" aria-selected="false" data-i18n="spatial.suiteView">Sea Suite</button>
+            </div>
+
+            <!-- Bottom Architectural Wing & Floorplan Bar -->
+            <div class="spatial-overlay-bar">
+              <div class="wing-plan" aria-label="Courtyard architectural layout">
+                <svg viewBox="0 0 220 96" class="plan-svg" role="img" aria-label="U-shaped courtyard architectural plan">
+                  <!-- U-shaped architectural footprint -->
+                  <path d="M16 14 H56 V66 H164 V14 H204 V84 H16 Z" fill="rgba(252,251,248,0.08)" stroke="rgba(252,251,248,0.45)" stroke-width="1"/>
+                  <!-- Pool rectangle -->
+                  <rect x="74" y="18" width="72" height="36" fill="rgba(28,110,125,0.42)" stroke="rgba(252,251,248,0.5)" stroke-width="0.8"/>
+                  <!-- Clickable Wing Markers -->
+                  <g class="plan-pin is-active" data-suite-pin="superior" tabindex="0">
+                    <circle cx="110" cy="75" r="5" class="pin-ring"/>
+                    <circle cx="110" cy="75" r="2.2" class="pin-core"/>
+                  </g>
+                  <g class="plan-pin" data-suite-pin="standard" tabindex="0">
+                    <circle cx="36" cy="42" r="5" class="pin-ring"/>
+                    <circle cx="36" cy="42" r="2.2" class="pin-core"/>
+                  </g>
+                  <g class="plan-pin" data-suite-pin="apartment" tabindex="0">
+                    <circle cx="184" cy="42" r="5" class="pin-ring"/>
+                    <circle cx="184" cy="42" r="2.2" class="pin-core"/>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="wing-tabs">
+                <button type="button" class="wing-tab" data-wing="standard">
+                  <span class="wing-kicker" data-i18n="wing.west">West Wing</span>
+                  <span class="wing-name" data-i18n="suite.standard.name">Standard Studio</span>
+                  <span class="wing-meta">22 m² · <span data-i18n="suite.standard.views">Inland &amp; Pool View</span></span>
+                </button>
+                <button type="button" class="wing-tab is-active" data-wing="superior">
+                  <span class="wing-kicker" data-i18n="wing.central">Central Courtyard</span>
+                  <span class="wing-name" data-i18n="suite.superior.name">Superior Studio</span>
+                  <span class="wing-meta">25 m² · <span data-i18n="suite.superior.views">Sea, Pool &amp; Inland View</span></span>
+                </button>
+                <button type="button" class="wing-tab" data-wing="apartment">
+                  <span class="wing-kicker" data-i18n="wing.east">Upper Sea Wing</span>
+                  <span class="wing-name" data-i18n="suite.apartment.name">One Bedroom Apartment</span>
+                  <span class="wing-meta">35 m² · <span data-i18n="suite.apartment.views">Separate Bedroom · Sea View</span></span>
+                </button>
+              </div>
+
+              <div class="wing-action">
+                <button type="button" class="btn-ghost-light" id="spatialReserveBtn" data-i18n="spatial.selectBooking">Select for Direct Booking</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <section class="showreel-section" id="showreel">
+    <div class="container">
+      <div class="showreel-head hf-reveal">
+        <div>
+          <p class="eyebrow" data-i18n="showreel.eyebrow">CINEMATIC OVERVIEW · PAPHOS</p>
+          <h2 class="section-title" data-i18n="showreel.title">Inside Princessa Vera Hotel Apartments</h2>
+        </div>
+        <p style="max-width:460px;margin:0;color:var(--muted);" data-i18n="showreel.lead">Sunlit courtyard architecture, three calm residence categories and direct 24h reception hospitality — 300 metres from Lighthouse Beach.</p>
+      </div>
+      <div class="showreel-frame hf-reveal">
+        <video autoplay muted loop playsinline controls preload="metadata" poster="assets/video/showreel-poster.jpg">
+          <source src="assets/video/showreel.mp4" type="video/mp4">
+        </video>
+        <div class="showreel-meta">
+          <span>Princessa Vera Showreel · 1280×720 H.264</span>
+          <span>Kato Paphos · Cyprus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/original-logo.png" alt="Princessa Vera Hotel Apartments" style="height:38px;width:auto;margin-bottom:10px;">
+        <span class="footer-address">17, Tombs of the Kings Road · 8045 Pafos, Cyprus · Tel. +357 26 600 100 · info@princessaverahotel.com</span>
+      </div>
+      <div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="suites.html">Suites</a>
+          <a href="courtyard.html">Courtyard &amp; 3D</a>
+          <a href="dining.html">Dining &amp; Pools</a>
+          <a href="booking.html">Direct Booking</a>
+          <a href="contact.html">Contact</a>
+          <a href="legal.html">Legal &amp; Privacy</a>
+        </div>
+        <div class="footer-note" style="margin-top:12px;">
+          <span data-i18n="footer.preview">Non-public luxury website concept with WebGL atmosphere &amp; direct booking — prepared by PROJEKT EX</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script type="module" src="assets/js/spatial-stage.js"></script>
+  
+  <script src="assets/js/motion.js"></script>
+</body>
+</html>
