@@ -2,22 +2,10 @@
 
 > Diese Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX für Kellersanierung und Kellerabdichtung in Schwerin und Umgebung. Sie erklärt, woher Feuchtigkeit im Keller kommen kann, welche Abdichtungsverfahren üblich sind, wie der Ablauf aussieht und worauf Sie bei der Auswahl eines Fachbetriebs achten sollten. Der Preis richtet sich nach Ursache, Verfahren, Wandfläche, Zugänglichkeit und Zustand des Mauerwerks und wird vom ausführenden Betrieb als Angebot auf Anfrage erstellt. Die Anfrage stellen Sie über das 3-Schritt-Formular auf dieser Seite.
 
-## Überblick
-- Betreiber: PROJEKT EX (https://projektex.de/)
-- Art der Seite: unabhängige Anfrage- und Informationsseite, kein Handwerksbetrieb
-- Leistung: Kellersanierung & Abdichtung
-- Region: Schwerin, Schwerin und Umgebung
-- Preis: Preis auf Anfrage
-- Status: Demo, nicht live geschaltet; Formular sendet keine Daten
-- Sprache: Deutsch
+Betreiber: PROJEKT EX (https://projektex.de/) – Engelstränen UG (haftungsbeschränkt) i. G., Gothaerstr. 31, 40880 Ratingen. Unabhängige regionale Informations- und Anfrage-Plattform (kein einzelner Handwerksbetrieb).
 
-## Fakten
-- Leistung: Kellersanierung, Kellerabdichtung von außen und innen, nachträgliche Horizontalsperre, Sanierputz, Drainage
-- Gebiet: Schwerin und Umgebung
-- Preis: Preis auf Anfrage – abhängig von Ursache, Verfahren, Wandfläche, Zugänglichkeit und Zustand des Mauerwerks
-- Ablauf: Anfrage → Besichtigung und Ursachenklärung durch den Fachbetrieb → schriftliches Angebot → Ausführung
-- Anfrageweg: 3-Schritt-Formular auf dieser Seite
-- Betreiber: PROJEKT EX (projektex.de) – unabhängige Anfrage- und Informationsseite, kein Sanierungsbetrieb
+## Einzugsgebiet
+Schwerin, Schwerin und Umgebung
 
 ## Leistungen
 - Kellerabdichtung von außen: Die erdberührten Kellerwände werden freigelegt und von außen abgedichtet, häufig zusammen mit Perimeterdämmung und Drainage. Sinnvoll, wenn die Wände von außen zugänglich sind.
@@ -34,22 +22,22 @@
 4. Ausführung & Abschluss: Der Betrieb führt die Arbeiten aus; anschließend werden die Arbeiten gemeinsam abgenommen.
 
 ## Häufige Fragen
-- Was kostet eine Kellersanierung mit Abdichtung in Schwerin?
-  Einen pauschalen Preis gibt es nicht. Die Kosten hängen vor allem von der Ursache der Feuchtigkeit, dem gewählten Verfahren, der Wandfläche, der Zugänglichkeit und dem Zustand des Mauerwerks ab. Ein Fachbetrieb erstellt nach einer Besichtigung ein Angebot. Preis auf Anfrage.
-- Woran erkenne ich, dass mein Keller abgedichtet werden muss?
-  Typische Hinweise sind feuchte oder dunkle Flecken an Kellerwänden, abplatzender Putz, Salzausblühungen, muffiger Geruch und Schimmel. Eine Begutachtung durch einen Fachbetrieb schafft Klarheit über die Ursache.
-- Keller von außen oder von innen abdichten?
-  Wenn die Kellerwände von außen zugänglich sind, wird häufig von außen abgedichtet, weil die Feuchtigkeit dann gar nicht erst ins Mauerwerk gelangt. Ist ein Freilegen nicht möglich, kann eine Innenabdichtung in Frage kommen. Welche Lösung passt, entscheidet der Fachbetrieb nach der Besichtigung.
-- Was ist eine nachträgliche Horizontalsperre?
-  Eine Horizontalsperre soll verhindern, dass Feuchtigkeit im Mauerwerk kapillar nach oben steigt. Fehlt sie oder ist sie beschädigt, kann sie nachträglich eingebracht werden, zum Beispiel per Injektion oder mit mechanischen Verfahren.
-- Wie läuft eine Anfrage über diese Seite ab?
-  Sie beschreiben Ihren Keller in drei kurzen Schritten. Im Demo-Betrieb wird die Anfrage nicht versendet. Nach einer Live-Schaltung kann sie an einen passenden regionalen Fachbetrieb weitergegeben werden, der sich zur Besichtigung meldet.
-- Ist diese Seite ein Sanierungsbetrieb?
-  Nein. Die Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX. Die Ausführung erfolgt durch einen regionalen Fachbetrieb.
-- Für welche Orte ist die Anfrage gedacht?
-  Für Schwerin und umliegende Orte.
+- Q: Was kostet eine Kellersanierung mit Abdichtung in Schwerin?
+  A: Einen pauschalen Preis gibt es nicht. Die Kosten hängen vor allem von der Ursache der Feuchtigkeit, dem gewählten Verfahren, der Wandfläche, der Zugänglichkeit und dem Zustand des Mauerwerks ab. Ein Fachbetrieb erstellt nach einer Besichtigung ein Angebot. Preis auf Anfrage.
+- Q: Woran erkenne ich, dass mein Keller abgedichtet werden muss?
+  A: Typische Hinweise sind feuchte oder dunkle Flecken an Kellerwänden, abplatzender Putz, Salzausblühungen, muffiger Geruch und Schimmel. Eine Begutachtung durch einen Fachbetrieb schafft Klarheit über die Ursache.
+- Q: Keller von außen oder von innen abdichten?
+  A: Wenn die Kellerwände von außen zugänglich sind, wird häufig von außen abgedichtet, weil die Feuchtigkeit dann gar nicht erst ins Mauerwerk gelangt. Ist ein Freilegen nicht möglich, kann eine Innenabdichtung in Frage kommen. Welche Lösung passt, entscheidet der Fachbetrieb nach der Besichtigung.
+- Q: Was ist eine nachträgliche Horizontalsperre?
+  A: Eine Horizontalsperre soll verhindern, dass Feuchtigkeit im Mauerwerk kapillar nach oben steigt. Fehlt sie oder ist sie beschädigt, kann sie nachträglich eingebracht werden, zum Beispiel per Injektion oder mit mechanischen Verfahren.
+- Q: Wie läuft eine Anfrage über diese Seite ab?
+  A: Sie beschreiben Ihren Keller in drei kurzen Schritten. Im Demo-Betrieb wird die Anfrage nicht versendet. Nach einer Live-Schaltung kann sie an einen passenden regionalen Fachbetrieb weitergegeben werden, der sich zur Besichtigung meldet.
+- Q: Ist diese Seite ein Sanierungsbetrieb?
+  A: Nein. Die Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX. Die Ausführung erfolgt durch einen regionalen Fachbetrieb.
+- Q: Für welche Orte ist die Anfrage gedacht?
+  A: Für Schwerin und umliegende Orte.
 
 ## Wichtige Seiten
 - [Startseite](https://example.invalid/kellersanierung-abdichtung-schwerin/)
-- [Impressum (Platzhalter)](https://example.invalid/kellersanierung-abdichtung-schwerin/impressum.html)
-- [Datenschutz (Platzhalter)](https://example.invalid/kellersanierung-abdichtung-schwerin/datenschutz.html)
+- [Impressum](https://example.invalid/kellersanierung-abdichtung-schwerin/impressum.html)
+- [Datenschutz](https://example.invalid/kellersanierung-abdichtung-schwerin/datenschutz.html)

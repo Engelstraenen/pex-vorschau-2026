@@ -2,22 +2,10 @@
 
 > This website is an independent enquiry and information page by PROJEKT EX for retaining wall construction in Larnaca and the Larnaca District, Cyprus. A retaining wall holds back soil where the ground level changes, for example on a sloping villa plot, along a boundary or between garden terraces. Common types include reinforced concrete walls, concrete block walls, natural stone walls and walls made of precast or interlocking concrete blocks. Drainage behind the wall is an important part of the construction, because water pressure can damage a wall over time. This page explains the common wall types, how a typical project works and what to check before choosing a contractor. The price depends on the length and height of the wall, the wall type, the soil and ground conditions, excavation, foundations, drainage and the finish, and is quoted by the contractor on request. You can send an enquiry using the 3-step selection on this page.
 
-## Overview
-- Operator: PROJEKT EX (https://projektex.de/)
-- Type of page: independent enquiry and information page, not an installation company
-- Service: Retaining Wall Construction (Villa)
-- Area: Larnaca, Larnaca District
-- Price: price on request
-- Status: demo, not live; the form does not send any data
-- Language: English
+Operator: PROJEKT EX (https://projektex.de/) – Engelstränen UG (haftungsbeschränkt) i. G., Gothaerstr. 31, 40880 Ratingen, Germany. Independent regional information and enquiry platform (not a single contracting company).
 
-## Facts
-- Service: Retaining wall construction: reinforced concrete walls, block walls, natural stone walls, precast block walls, drainage behind walls, repair of damaged retaining walls
-- Area: Larnaca and the Larnaca District
-- Price: Price on request – depends on wall length and height, wall type, soil and ground conditions, excavation, foundations, drainage and finish
-- Process: Enquiry → site visit by the contractor → written quote → construction
-- How to enquire: 3-step selection on this page
-- Operator: PROJEKT EX (projektex.de) – independent enquiry and information page, not a construction company
+## Service area
+Larnaca, Larnaca District
 
 ## Services
 - Reinforced concrete retaining walls: Walls cast in reinforced concrete on a foundation, often used where higher soil loads have to be held back.
@@ -34,22 +22,22 @@
 4. Construction & handover: The ground is excavated, the foundation and wall are built, drainage and backfill are installed, and the work is checked together at the end.
 
 ## Frequently asked questions
-- How much does retaining wall construction in Larnaca cost?
-  There is no flat price. The cost depends mainly on the length and height of the wall, the wall type, the soil and ground conditions, excavation, foundations, drainage and the finish. A contractor prepares a quote after a site visit. Price on request.
-- What is a retaining wall?
-  A retaining wall is a wall that holds back soil where the ground level changes, for example on a sloping plot, along a boundary or between garden terraces.
-- Which types of retaining walls are common?
-  Common types include reinforced concrete walls, concrete block walls, natural stone walls and walls made of precast or interlocking concrete blocks. The suitable type depends on height, loads, ground conditions and the preferred look.
-- Why is drainage important behind a retaining wall?
-  Water that collects behind a wall increases the pressure on it. Drainage gravel, geotextile, drainage pipes and weep holes help water escape and reduce the risk of cracks, bulging or leaning.
-- Do I need a permit for a retaining wall in Cyprus?
-  Requirements can depend on the wall, the plot and the planned work. Ask the contractor and, if needed, the local authority or an engineer before construction.
-- How does an enquiry through this page work?
-  You choose your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local contractor who contacts you about a site visit.
-- Is this website a construction company?
-  No. This website is an independent enquiry and information page by PROJEKT EX. The work is carried out by a local contractor.
+- Q: How much does retaining wall construction in Larnaca cost?
+  A: There is no flat price. The cost depends mainly on the length and height of the wall, the wall type, the soil and ground conditions, excavation, foundations, drainage and the finish. A contractor prepares a quote after a site visit. Price on request.
+- Q: What is a retaining wall?
+  A: A retaining wall is a wall that holds back soil where the ground level changes, for example on a sloping plot, along a boundary or between garden terraces.
+- Q: Which types of retaining walls are common?
+  A: Common types include reinforced concrete walls, concrete block walls, natural stone walls and walls made of precast or interlocking concrete blocks. The suitable type depends on height, loads, ground conditions and the preferred look.
+- Q: Why is drainage important behind a retaining wall?
+  A: Water that collects behind a wall increases the pressure on it. Drainage gravel, geotextile, drainage pipes and weep holes help water escape and reduce the risk of cracks, bulging or leaning.
+- Q: Do I need a permit for a retaining wall in Cyprus?
+  A: Requirements can depend on the wall, the plot and the planned work. Ask the contractor and, if needed, the local authority or an engineer before construction.
+- Q: How does an enquiry through this page work?
+  A: You choose your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local contractor who contacts you about a site visit.
+- Q: Is this website a construction company?
+  A: No. This website is an independent enquiry and information page by PROJEKT EX. The work is carried out by a local contractor.
 
 ## Key pages
 - [Home](https://example.invalid/retaining-wall-construction-larnaca/)
-- [Legal notice (placeholder)](https://example.invalid/retaining-wall-construction-larnaca/legal.html)
-- [Privacy notice (placeholder)](https://example.invalid/retaining-wall-construction-larnaca/privacy.html)
+- [Legal notice](https://example.invalid/retaining-wall-construction-larnaca/legal.html)
+- [Privacy notice](https://example.invalid/retaining-wall-construction-larnaca/privacy.html)

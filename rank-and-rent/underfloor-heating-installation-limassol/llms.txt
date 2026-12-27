@@ -2,22 +2,10 @@
 
 > This website is an independent enquiry and information page by PROJEKT EX for underfloor heating installation in Limassol and the Limassol District, Cyprus. It explains the difference between hydronic and electric underfloor heating, how a typical project works and what to check before choosing an installer. The price depends on the floor area, the system type, the heat source and the condition of the existing floor, and is quoted by the installer on request. You can send an enquiry using the 3-step form on this page.
 
-## Overview
-- Operator: PROJEKT EX (https://projektex.de/)
-- Type of page: independent enquiry and information page, not an installation company
-- Service: Underfloor Heating Installation
-- Area: Limassol, Limassol District
-- Price: price on request
-- Status: demo, not live; the form does not send any data
-- Language: English
+Operator: PROJEKT EX (https://projektex.de/) – Engelstränen UG (haftungsbeschränkt) i. G., Gothaerstr. 31, 40880 Ratingen, Germany. Independent regional information and enquiry platform (not a single contracting company).
 
-## Facts
-- Service: Underfloor heating installation: hydronic (water-based) and electric systems, controls, connection to heat pumps or boilers
-- Area: Limassol and the Limassol District
-- Price: Price on request – depends on floor area, system type, heat source, floor build-up and controls
-- Process: Enquiry → site survey by the installer → written quote → installation and commissioning
-- How to enquire: 3-step form on this page
-- Operator: PROJEKT EX (projektex.de) – independent enquiry and information page, not an installation company
+## Service area
+Limassol, Limassol District
 
 ## Services
 - Hydronic underfloor heating: Warm water circulates through pipes laid in the floor screed. Often combined with a heat pump or boiler and suitable for larger areas in villas and new builds.
@@ -34,22 +22,22 @@
 4. Installation & commissioning: The system is installed, pressure-tested or electrically tested, and handed over with operating instructions.
 
 ## Frequently asked questions
-- How much does underfloor heating installation in Limassol cost?
-  There is no flat price. The cost depends mainly on the floor area, whether the system is hydronic or electric, the heat source, the floor build-up and the controls. An installer prepares a quote after a site survey. Price on request.
-- Is underfloor heating useful in Cyprus if winters are mild?
-  Yes, many homes in Cyprus still need heating on cooler winter days and nights. Underfloor heating provides even, low-temperature heat without visible radiators.
-- Can underfloor heating be combined with a heat pump?
-  Hydronic underfloor heating works at low water temperatures and is therefore commonly combined with air-to-water heat pumps. The installer checks the sizing on site.
-- Can underfloor heating be installed during a renovation?
-  Often yes, but it depends on the existing floor build-up and the available height. Electric or low-profile systems may be considered for renovations.
-- How does an enquiry through this page work?
-  You describe your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local installer who contacts you about a site survey.
-- Is this website an installation company?
-  No. This is an independent enquiry and information page operated by PROJEKT EX. Installation is carried out by a local specialist company.
-- Which areas does this page cover?
-  Limassol and the surrounding Limassol District.
+- Q: How much does underfloor heating installation in Limassol cost?
+  A: There is no flat price. The cost depends mainly on the floor area, whether the system is hydronic or electric, the heat source, the floor build-up and the controls. An installer prepares a quote after a site survey. Price on request.
+- Q: Is underfloor heating useful in Cyprus if winters are mild?
+  A: Yes, many homes in Cyprus still need heating on cooler winter days and nights. Underfloor heating provides even, low-temperature heat without visible radiators.
+- Q: Can underfloor heating be combined with a heat pump?
+  A: Hydronic underfloor heating works at low water temperatures and is therefore commonly combined with air-to-water heat pumps. The installer checks the sizing on site.
+- Q: Can underfloor heating be installed during a renovation?
+  A: Often yes, but it depends on the existing floor build-up and the available height. Electric or low-profile systems may be considered for renovations.
+- Q: How does an enquiry through this page work?
+  A: You describe your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local installer who contacts you about a site survey.
+- Q: Is this website an installation company?
+  A: No. This is an independent enquiry and information page operated by PROJEKT EX. Installation is carried out by a local specialist company.
+- Q: Which areas does this page cover?
+  A: Limassol and the surrounding Limassol District.
 
 ## Key pages
 - [Home](https://example.invalid/underfloor-heating-installation-limassol/)
-- [Legal notice (placeholder)](https://example.invalid/underfloor-heating-installation-limassol/legal.html)
-- [Privacy notice (placeholder)](https://example.invalid/underfloor-heating-installation-limassol/privacy.html)
+- [Legal notice](https://example.invalid/underfloor-heating-installation-limassol/legal.html)
+- [Privacy notice](https://example.invalid/underfloor-heating-installation-limassol/privacy.html)

@@ -2,22 +2,10 @@
 
 > This website is an independent enquiry and information page by PROJEKT EX for external wall insulation and facade cladding in Larnaca and the Larnaca District, Cyprus. External wall insulation means adding an insulation layer to the outside of the building walls. A common method is an external thermal insulation composite system, in which insulation boards are fixed to the wall, covered with a reinforced base coat and finished with render or another coating. Another option is a ventilated facade cladding, where cladding panels are mounted in front of the insulation with an air gap. This page explains the common system types, how a typical project works and what to check before choosing an installer. The price depends on the wall area, the insulation material and thickness, the condition of the existing walls, the finish, scaffolding and details around windows, balconies and the roof, and is quoted by the installer on request. You can send an enquiry using the 3-step form on this page.
 
-## Overview
-- Operator: PROJEKT EX (https://projektex.de/)
-- Type of page: independent enquiry and information page, not an installation company
-- Service: External Thermal Insulation / Facade Cladding
-- Area: Larnaca, Larnaca District
-- Price: price on request
-- Status: demo, not live; the form does not send any data
-- Language: English
+Operator: PROJEKT EX (https://projektex.de/) – Engelstränen UG (haftungsbeschränkt) i. G., Gothaerstr. 31, 40880 Ratingen, Germany. Independent regional information and enquiry platform (not a single contracting company).
 
-## Facts
-- Service: External wall insulation and facade cladding: composite insulation systems with render finish, ventilated cladding, repairs to existing facades
-- Area: Larnaca and the Larnaca District
-- Price: Price on request – depends on wall area, insulation material and thickness, wall condition, finish, scaffolding and details
-- Process: Enquiry → site survey by the installer → written quote → installation
-- How to enquire: 3-step form on this page
-- Operator: PROJEKT EX (projektex.de) – independent enquiry and information page, not an installation company
+## Service area
+Larnaca, Larnaca District
 
 ## Services
 - External thermal insulation composite system: Insulation boards are fixed to the outside walls, covered with a reinforced base coat and finished with render or another coating.
@@ -34,22 +22,22 @@
 4. Installation & handover: Scaffolding is erected, the insulation is fixed, reinforced and finished, and the work is checked together at the end.
 
 ## Frequently asked questions
-- How much does external wall insulation in Larnaca cost?
-  There is no flat price. The cost depends mainly on the wall area, the insulation material and thickness, the condition of the existing walls, the finish, scaffolding and details around windows, balconies and the roof. An installer prepares a quote after a site survey. Price on request.
-- What is external wall insulation?
-  External wall insulation means adding an insulation layer to the outside of the building walls. It forms a continuous layer and can be finished with render or with cladding.
-- What is an external thermal insulation composite system?
-  It is a coordinated system in which insulation boards are fixed to the outside wall, covered with a reinforced base coat and finished with render or another coating.
-- What is the difference between a composite system and ventilated cladding?
-  In a composite system the insulation is finished directly with render. In a ventilated facade, cladding panels are mounted in front of the insulation with an air gap between them.
-- Can I stay in the house during the work?
-  Usually yes, because the work takes place outside. Scaffolding, noise and temporary restrictions around windows or entrances should be discussed with the installer in advance.
-- Do I need a permit for external wall insulation in Cyprus?
-  Requirements can depend on the building, the property and the planned work. Ask the installer and, if needed, the local authority before installation.
-- How does an enquiry through this page work?
-  You describe your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local installer who contacts you about a site survey.
+- Q: How much does external wall insulation in Larnaca cost?
+  A: There is no flat price. The cost depends mainly on the wall area, the insulation material and thickness, the condition of the existing walls, the finish, scaffolding and details around windows, balconies and the roof. An installer prepares a quote after a site survey. Price on request.
+- Q: What is external wall insulation?
+  A: External wall insulation means adding an insulation layer to the outside of the building walls. It forms a continuous layer and can be finished with render or with cladding.
+- Q: What is an external thermal insulation composite system?
+  A: It is a coordinated system in which insulation boards are fixed to the outside wall, covered with a reinforced base coat and finished with render or another coating.
+- Q: What is the difference between a composite system and ventilated cladding?
+  A: In a composite system the insulation is finished directly with render. In a ventilated facade, cladding panels are mounted in front of the insulation with an air gap between them.
+- Q: Can I stay in the house during the work?
+  A: Usually yes, because the work takes place outside. Scaffolding, noise and temporary restrictions around windows or entrances should be discussed with the installer in advance.
+- Q: Do I need a permit for external wall insulation in Cyprus?
+  A: Requirements can depend on the building, the property and the planned work. Ask the installer and, if needed, the local authority before installation.
+- Q: How does an enquiry through this page work?
+  A: You describe your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local installer who contacts you about a site survey.
 
 ## Key pages
 - [Home](https://example.invalid/external-wall-insulation-larnaca/)
-- [Legal notice (placeholder)](https://example.invalid/external-wall-insulation-larnaca/legal.html)
-- [Privacy notice (placeholder)](https://example.invalid/external-wall-insulation-larnaca/privacy.html)
+- [Legal notice](https://example.invalid/external-wall-insulation-larnaca/legal.html)
+- [Privacy notice](https://example.invalid/external-wall-insulation-larnaca/privacy.html)

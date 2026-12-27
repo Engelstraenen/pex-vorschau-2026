@@ -2,22 +2,10 @@
 
 > Diese Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX für Fassadendämmung mit Wärmedämmverbundsystem (WDVS) in Plauen und im Vogtland. Bei einem WDVS werden Dämmplatten auf die Außenwand geklebt, gedübelt oder geschient. Darüber folgen eine Armierungsschicht mit eingebettetem Gewebe und der Oberputz oder eine andere Schlussbeschichtung. Diese Seite erklärt den Aufbau, den Unterschied zu vorgehängten hinterlüfteten Fassaden und zur Innendämmung, den Ablauf und worauf Sie bei Angeboten achten sollten. Der Preis richtet sich nach Fassadenfläche, Dämmstoff, Dämmstärke, Zustand des Untergrunds, Putzsystem, Gerüst und Anschlüssen an Fenstern, Sockel und Dach und wird vom ausführenden Fachbetrieb als Angebot auf Anfrage erstellt. Die Anfrage stellen Sie über das 3-Schritt-Formular auf dieser Seite.
 
-## Überblick
-- Betreiber: PROJEKT EX (https://projektex.de/)
-- Art der Seite: unabhängige Anfrage- und Informationsseite, kein Handwerksbetrieb
-- Leistung: Fassadendämmung / Wärmedämmverbundsystem (WDVS)
-- Region: Plauen, Vogtland
-- Preis: Preis auf Anfrage
-- Status: Demo, nicht live geschaltet; Formular sendet keine Daten
-- Sprache: Deutsch
+Betreiber: PROJEKT EX (https://projektex.de/) – Engelstränen UG (haftungsbeschränkt) i. G., Gothaerstr. 31, 40880 Ratingen. Unabhängige regionale Informations- und Anfrage-Plattform (kein einzelner Handwerksbetrieb).
 
-## Fakten
-- Leistung: Fassadendämmung mit Wärmedämmverbundsystem (WDVS): Dämmplatten, Armierung, Oberputz sowie Anschlüsse an Sockel, Fenster und Dach
-- Gebiet: Plauen und Vogtland
-- Preis: Preis auf Anfrage – abhängig von Fassadenfläche, Dämmstoff, Dämmstärke, Untergrund, Putzsystem, Gerüst und Anschlüssen
-- Ablauf: Anfrage → Besichtigung der Fassade durch den Fachbetrieb → schriftliches Angebot → Ausführung
-- Anfrageweg: 3-Schritt-Formular auf dieser Seite
-- Betreiber: PROJEKT EX (projektex.de) – unabhängige Anfrage- und Informationsseite, kein ausführender Fachbetrieb
+## Einzugsgebiet
+Plauen, Vogtland
 
 ## Leistungen
 - WDVS auf verputzten Außenwänden: Dämmplatten werden auf die Außenwand aufgebracht, mit einer Armierungsschicht und Gewebe überzogen und anschließend verputzt.
@@ -34,22 +22,22 @@
 4. Ausführung & Abschluss: Das Gerüst wird gestellt, die Dämmung aufgebracht, armiert und verputzt; anschließend werden die Arbeiten gemeinsam abgenommen.
 
 ## Häufige Fragen
-- Was kostet eine Fassadendämmung mit WDVS in Plauen?
-  Einen pauschalen Preis gibt es nicht. Die Kosten hängen vor allem von der Fassadenfläche, dem Dämmstoff, der Dämmstärke, dem Zustand des Untergrunds, dem Putzsystem, dem Gerüst und den Anschlüssen ab. Ein Fachbetrieb erstellt nach einer Besichtigung ein Angebot. Preis auf Anfrage.
-- Was ist ein Wärmedämmverbundsystem (WDVS)?
-  Ein WDVS ist ein aufeinander abgestimmtes System zur Außendämmung von Wänden. Dämmplatten werden auf die Außenwand aufgebracht, mit einer Armierungsschicht und Gewebe überzogen und mit einem Oberputz oder einer anderen Schlussbeschichtung versehen.
-- Was ist der Unterschied zwischen WDVS, vorgehängter hinterlüfteter Fassade und Innendämmung?
-  Beim WDVS liegt die Dämmung außen und wird direkt verputzt. Bei einer vorgehängten hinterlüfteten Fassade sitzt zwischen Dämmung und äußerer Bekleidung ein Hinterlüftungsraum. Bei der Innendämmung wird die Dämmung auf der Innenseite der Außenwand angebracht, etwa wenn die Außenfassade erhalten bleiben soll.
-- Welche Dämmstoffe kommen für die Fassade in Frage?
-  Üblich sind unter anderem Polystyrol-Hartschaum, Mineralwolle, Holzfaserdämmplatten und Mineralschaumplatten. Welcher Dämmstoff geeignet ist, hängt von Untergrund, Anforderungen an Brand- und Feuchteschutz und der gewünschten Oberfläche ab und wird vom Fachbetrieb vor Ort geklärt.
-- Kann man während der Arbeiten im Haus wohnen bleiben?
-  In der Regel ja, weil die Arbeiten außen stattfinden. Gerüst, Lärm und zeitweise eingeschränkte Nutzung von Fenstern oder Eingängen sollten Sie vorab mit dem Fachbetrieb besprechen.
-- Wie läuft eine Anfrage über diese Seite ab?
-  Sie beschreiben Ihr Gebäude in drei kurzen Schritten. Im Demo-Betrieb wird die Anfrage nicht versendet. Nach einer Live-Schaltung kann sie an einen passenden regionalen Fachbetrieb weitergegeben werden, der sich zur Besichtigung meldet.
-- Ist diese Seite ein ausführender Fachbetrieb?
-  Nein. Die Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX. Die Ausführung erfolgt durch einen regionalen Fachbetrieb.
+- Q: Was kostet eine Fassadendämmung mit WDVS in Plauen?
+  A: Einen pauschalen Preis gibt es nicht. Die Kosten hängen vor allem von der Fassadenfläche, dem Dämmstoff, der Dämmstärke, dem Zustand des Untergrunds, dem Putzsystem, dem Gerüst und den Anschlüssen ab. Ein Fachbetrieb erstellt nach einer Besichtigung ein Angebot. Preis auf Anfrage.
+- Q: Was ist ein Wärmedämmverbundsystem (WDVS)?
+  A: Ein WDVS ist ein aufeinander abgestimmtes System zur Außendämmung von Wänden. Dämmplatten werden auf die Außenwand aufgebracht, mit einer Armierungsschicht und Gewebe überzogen und mit einem Oberputz oder einer anderen Schlussbeschichtung versehen.
+- Q: Was ist der Unterschied zwischen WDVS, vorgehängter hinterlüfteter Fassade und Innendämmung?
+  A: Beim WDVS liegt die Dämmung außen und wird direkt verputzt. Bei einer vorgehängten hinterlüfteten Fassade sitzt zwischen Dämmung und äußerer Bekleidung ein Hinterlüftungsraum. Bei der Innendämmung wird die Dämmung auf der Innenseite der Außenwand angebracht, etwa wenn die Außenfassade erhalten bleiben soll.
+- Q: Welche Dämmstoffe kommen für die Fassade in Frage?
+  A: Üblich sind unter anderem Polystyrol-Hartschaum, Mineralwolle, Holzfaserdämmplatten und Mineralschaumplatten. Welcher Dämmstoff geeignet ist, hängt von Untergrund, Anforderungen an Brand- und Feuchteschutz und der gewünschten Oberfläche ab und wird vom Fachbetrieb vor Ort geklärt.
+- Q: Kann man während der Arbeiten im Haus wohnen bleiben?
+  A: In der Regel ja, weil die Arbeiten außen stattfinden. Gerüst, Lärm und zeitweise eingeschränkte Nutzung von Fenstern oder Eingängen sollten Sie vorab mit dem Fachbetrieb besprechen.
+- Q: Wie läuft eine Anfrage über diese Seite ab?
+  A: Sie beschreiben Ihr Gebäude in drei kurzen Schritten. Im Demo-Betrieb wird die Anfrage nicht versendet. Nach einer Live-Schaltung kann sie an einen passenden regionalen Fachbetrieb weitergegeben werden, der sich zur Besichtigung meldet.
+- Q: Ist diese Seite ein ausführender Fachbetrieb?
+  A: Nein. Die Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX. Die Ausführung erfolgt durch einen regionalen Fachbetrieb.
 
 ## Wichtige Seiten
 - [Startseite](https://example.invalid/fassadendaemmung-wdvs-plauen/)
-- [Impressum (Platzhalter)](https://example.invalid/fassadendaemmung-wdvs-plauen/impressum.html)
-- [Datenschutz (Platzhalter)](https://example.invalid/fassadendaemmung-wdvs-plauen/datenschutz.html)
+- [Impressum](https://example.invalid/fassadendaemmung-wdvs-plauen/impressum.html)
+- [Datenschutz](https://example.invalid/fassadendaemmung-wdvs-plauen/datenschutz.html)

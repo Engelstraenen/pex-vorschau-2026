@@ -2,22 +2,10 @@
 
 > This website is an independent enquiry and information page by PROJEKT EX for glass roof and terrace enclosure in Larnaca and the Larnaca District, Cyprus. A glass roof covers a terrace, veranda or patio with glass panels held in a supporting structure, often made of aluminium. A terrace enclosure adds glass walls or sliding or folding glass panels at the sides, so the space can be protected from rain and wind and opened when the weather is pleasant. This page explains the common system types, how a typical project works and what to check before choosing an installer. The price depends on the size, the roof type, the glass, the supporting structure, the side panels and the condition of the existing terrace, and is quoted by the installer on request. You can send an enquiry using the 3-step form on this page.
 
-## Overview
-- Operator: PROJEKT EX (https://projektex.de/)
-- Type of page: independent enquiry and information page, not an installation company
-- Service: Glass Roof & Terrace Enclosure
-- Area: Larnaca, Larnaca District
-- Price: price on request
-- Status: demo, not live; the form does not send any data
-- Language: English
+Operator: PROJEKT EX (https://projektex.de/) – Engelstränen UG (haftungsbeschränkt) i. G., Gothaerstr. 31, 40880 Ratingen, Germany. Independent regional information and enquiry platform (not a single contracting company).
 
-## Facts
-- Service: Glass roofs and terrace enclosures: fixed, opening and retractable glass roofs, sliding or folding glass side panels
-- Area: Larnaca and the Larnaca District
-- Price: Price on request – depends on size, roof type, glass, supporting structure, side panels and the condition of the existing terrace
-- Process: Enquiry → site survey and measurement by the installer → written quote → installation
-- How to enquire: 3-step form on this page
-- Operator: PROJEKT EX (projektex.de) – independent enquiry and information page, not an installation company
+## Service area
+Larnaca, Larnaca District
 
 ## Services
 - Fixed glass roof: Glass panels are fixed in a supporting frame above a terrace or veranda. The roof lets in daylight and protects the space below from rain.
@@ -34,22 +22,22 @@
 4. Installation & handover: The installer fits the structure, roof and panels, checks drainage and movement, and explains how to open, close and clean the system.
 
 ## Frequently asked questions
-- How much does a glass roof or terrace enclosure in Larnaca cost?
-  There is no flat price. The cost depends mainly on the size, the roof type, the glass, the supporting structure, the side panels and the condition of the existing terrace. An installer prepares a quote after a site survey. Price on request.
-- What is a glass roof for a terrace?
-  A glass roof covers a terrace, veranda or patio with glass panels held in a supporting structure, often made of aluminium. It protects the space below from rain while letting in daylight.
-- What is the difference between a fixed and an opening glass roof?
-  A fixed glass roof stays closed. In an opening or retractable glass roof, panels can slide or retract so the terrace can be opened to the sky.
-- Can a terrace be enclosed at the sides as well?
-  Yes. Sliding or folding glass panels can close the sides of a terrace or veranda and can be moved aside to open the space.
-- Does a glass roof make a terrace very hot?
-  Glass lets in sunlight, so heat can build up depending on orientation and exposure. Tinted or solar-control glass, shading and opening systems can help; ask the installer which option suits your terrace.
-- Do I need a permit for a glass roof or terrace enclosure in Cyprus?
-  Requirements can depend on the building, the property and the planned structure. Ask the installer and, if needed, the local authority before installation.
-- How does an enquiry through this page work?
-  You describe your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local installer who contacts you about a site survey.
+- Q: How much does a glass roof or terrace enclosure in Larnaca cost?
+  A: There is no flat price. The cost depends mainly on the size, the roof type, the glass, the supporting structure, the side panels and the condition of the existing terrace. An installer prepares a quote after a site survey. Price on request.
+- Q: What is a glass roof for a terrace?
+  A: A glass roof covers a terrace, veranda or patio with glass panels held in a supporting structure, often made of aluminium. It protects the space below from rain while letting in daylight.
+- Q: What is the difference between a fixed and an opening glass roof?
+  A: A fixed glass roof stays closed. In an opening or retractable glass roof, panels can slide or retract so the terrace can be opened to the sky.
+- Q: Can a terrace be enclosed at the sides as well?
+  A: Yes. Sliding or folding glass panels can close the sides of a terrace or veranda and can be moved aside to open the space.
+- Q: Does a glass roof make a terrace very hot?
+  A: Glass lets in sunlight, so heat can build up depending on orientation and exposure. Tinted or solar-control glass, shading and opening systems can help; ask the installer which option suits your terrace.
+- Q: Do I need a permit for a glass roof or terrace enclosure in Cyprus?
+  A: Requirements can depend on the building, the property and the planned structure. Ask the installer and, if needed, the local authority before installation.
+- Q: How does an enquiry through this page work?
+  A: You describe your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local installer who contacts you about a site survey.
 
 ## Key pages
 - [Home](https://example.invalid/glass-roof-terrace-enclosure-larnaca/)
-- [Legal notice (placeholder)](https://example.invalid/glass-roof-terrace-enclosure-larnaca/legal.html)
-- [Privacy notice (placeholder)](https://example.invalid/glass-roof-terrace-enclosure-larnaca/privacy.html)
+- [Legal notice](https://example.invalid/glass-roof-terrace-enclosure-larnaca/legal.html)
+- [Privacy notice](https://example.invalid/glass-roof-terrace-enclosure-larnaca/privacy.html)

@@ -2,22 +2,10 @@
 
 > This website is an independent enquiry and information page by PROJEKT EX for swimming pool construction in Paralimni, Protaras and the Famagusta District, Cyprus. A private swimming pool is usually built as a reinforced concrete pool or as a pool finished with a PVC liner; common designs include skimmer pools, overflow pools and infinity (vanishing edge) pools. A typical project includes design, excavation, the pool structure, waterproofing or liner, plumbing and filtration equipment, the interior finish and the surrounding paving. This page explains the common pool types, how a typical project works and what to check before choosing a pool builder. The price depends on the size, shape and type of pool, the ground conditions, excavation, the finish, equipment such as filtration, heating or covers, and the surrounding works, and is quoted by the pool builder on request. You can send an enquiry using the 3-step selection on this page.
 
-## Overview
-- Operator: PROJEKT EX (https://projektex.de/)
-- Type of page: independent enquiry and information page, not an installation company
-- Service: Swimming Pool Construction (Villa)
-- Area: Paralimni, Protaras, Famagusta District
-- Price: price on request
-- Status: demo, not live; the form does not send any data
-- Language: English
+Operator: PROJEKT EX (https://projektex.de/) – Engelstränen UG (haftungsbeschränkt) i. G., Gothaerstr. 31, 40880 Ratingen, Germany. Independent regional information and enquiry platform (not a single contracting company).
 
-## Facts
-- Service: Swimming pool construction for villas and homes: reinforced concrete pools, liner pools, skimmer, overflow and infinity pools, pool equipment and surrounding works
-- Area: Paralimni, Protaras and the Famagusta District
-- Price: Price on request – depends on size, shape and type of pool, ground conditions, excavation, finish, equipment and surrounding works
-- Process: Enquiry → site visit by the pool builder → design and written quote → construction → handover
-- How to enquire: 3-step selection on this page
-- Operator: PROJEKT EX (projektex.de) – independent enquiry and information page, not a pool builder
+## Service area
+Paralimni, Protaras, Famagusta District
 
 ## Services
 - Reinforced concrete pools: A pool shell built from reinforced concrete, finished with tiles, mosaic or another waterproof finish. Shape and size can be planned to suit the plot.
@@ -34,22 +22,22 @@
 4. Construction & handover: After any required permits are in place, the pool is excavated and built, the finish, plumbing and equipment are installed, and the pool is filled and handed over.
 
 ## Frequently asked questions
-- How much does it cost to build a swimming pool in Paralimni?
-  There is no fixed price. The cost depends mainly on the size, shape and type of pool, the ground conditions, excavation, the finish, equipment such as filtration, heating or covers, and the surrounding works. A pool builder prepares a quote after a site visit. Price on request.
-- What is the difference between a concrete pool and a liner pool?
-  A reinforced concrete pool is usually finished with tiles or mosaic. A liner pool is finished with a waterproof PVC liner, which is available in different colours and patterns and is replaced when worn.
-- What is the difference between skimmer, overflow and infinity pools?
-  In a skimmer pool, water flows through openings at the waterline. In an overflow pool, water flows over the edge into a channel. An infinity or vanishing edge pool has one edge designed so the water appears to continue into the view.
-- Do I need a permit to build a swimming pool in Cyprus?
-  Building a swimming pool generally requires planning and building permission. Requirements depend on the property and the project, so check with the pool builder and the competent authority before construction starts.
-- How long does it take to build a swimming pool?
-  The construction time depends on the pool type, size, ground conditions, permits and the builder's schedule. Ask the pool builder to state the expected timeline in the quote.
-- How does an enquiry through this page work?
-  You choose your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local pool builder, who will contact you about a site visit.
-- Is this page a pool construction company?
-  No. This page is an independent enquiry and information page by PROJEKT EX. The work is carried out by a local pool builder.
+- Q: How much does it cost to build a swimming pool in Paralimni?
+  A: There is no fixed price. The cost depends mainly on the size, shape and type of pool, the ground conditions, excavation, the finish, equipment such as filtration, heating or covers, and the surrounding works. A pool builder prepares a quote after a site visit. Price on request.
+- Q: What is the difference between a concrete pool and a liner pool?
+  A: A reinforced concrete pool is usually finished with tiles or mosaic. A liner pool is finished with a waterproof PVC liner, which is available in different colours and patterns and is replaced when worn.
+- Q: What is the difference between skimmer, overflow and infinity pools?
+  A: In a skimmer pool, water flows through openings at the waterline. In an overflow pool, water flows over the edge into a channel. An infinity or vanishing edge pool has one edge designed so the water appears to continue into the view.
+- Q: Do I need a permit to build a swimming pool in Cyprus?
+  A: Building a swimming pool generally requires planning and building permission. Requirements depend on the property and the project, so check with the pool builder and the competent authority before construction starts.
+- Q: How long does it take to build a swimming pool?
+  A: The construction time depends on the pool type, size, ground conditions, permits and the builder's schedule. Ask the pool builder to state the expected timeline in the quote.
+- Q: How does an enquiry through this page work?
+  A: You choose your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local pool builder, who will contact you about a site visit.
+- Q: Is this page a pool construction company?
+  A: No. This page is an independent enquiry and information page by PROJEKT EX. The work is carried out by a local pool builder.
 
 ## Key pages
 - [Home](https://example.invalid/swimming-pool-construction-paralimni/)
-- [Legal notice (placeholder)](https://example.invalid/swimming-pool-construction-paralimni/legal.html)
-- [Privacy notice (placeholder)](https://example.invalid/swimming-pool-construction-paralimni/privacy.html)
+- [Legal notice](https://example.invalid/swimming-pool-construction-paralimni/legal.html)
+- [Privacy notice](https://example.invalid/swimming-pool-construction-paralimni/privacy.html)
