@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vorschau: Handy-Anruf V2 · PROJEKT EX</title>
+<style>
+  :root { --ink:#1D1D1F; --ink2:#6E6E73; --blue:#0071E3; --line:#E5E5EA; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", Inter, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 56px; }
+  .brand { font-size: 15px; font-weight: 600; letter-spacing: -.01em; }
+  .brand b { color: var(--blue); font-weight: 600; }
+  h1 { margin: 26px 0 10px; font-size: clamp(28px, 5vw, 44px); line-height: 1.05; letter-spacing: -.035em; font-weight: 650; }
+  .sub { margin: 0; max-width: 62ch; color: #424245; font-size: 16px; line-height: 1.5; }
+  .note { margin: 14px 0 0; font-size: 13px; color: var(--ink2); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 32px; }
+  .card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 4px; background: #fff; color: inherit; text-decoration: none; overflow: hidden; transition: border-color .18s ease; }
+  .card:hover, .card:focus-visible { border-color: #1D1D1F; }
+  .card:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .card.rec { border-color: #1D1D1F; }
+  .shot { background: #F5F5F7; border-bottom: 1px solid var(--line); padding: 18px 18px 0; display: flex; justify-content: center; }
+  .shot img { display: block; width: 100%; max-width: 260px; height: auto; border: 1px solid var(--line); border-bottom: 0; border-radius: 4px 4px 0 0; }
+  .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .ver { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); }
+  .ver b { font-size: 18px; letter-spacing: -.02em; text-transform: none; color: var(--ink); }
+  .rec .ver span { color: var(--blue); font-weight: 600; }
+  h2 { margin: 0; font-size: 17px; line-height: 1.3; letter-spacing: -.015em; }
+  p { margin: 0; font-size: 14px; line-height: 1.45; color: #424245; }
+  .open { margin-top: auto; padding-top: 10px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); font-size: 14px; font-weight: 600; color: var(--ink); }
+  .open i { font-style: normal; color: var(--blue); }
+  @media (max-width: 860px) {
+    .grid { grid-template-columns: 1fr; gap: 18px; }
+    .shot img { max-width: 220px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">PROJEKT <b>EX</b></div>
+  <h1>Handy-Anruf auf projektex.de: drei dezente Varianten</h1>
+  <p class="sub">Vorschau V2. Sie löst die Anrufleiste unter der Kopfzeile ab. In allen drei Varianten bleibt der Kopfbereich frei, die Nummer ist +49 1520 4388945, und der Hinweis „Hier antwortet unser KI-Assistent“ steht dabei. Am besten direkt am Handy öffnen und antippen.</p>
+  <p class="note">Nur Vorschau. Auf projektex.de ist nichts geändert.</p>
+
+  <div class="grid">
+    <a class="card rec" href="./v2-0/">
+      <span class="shot"><img src="./v2-0-offen.png" alt="V2.0: Hörer-Symbol im Header angetippt, darunter die Anruf-Zeile mit Nummer und KI-Hinweis" width="390" height="844"></span>
+      <span class="body">
+        <span class="ver"><b>V2.0</b><span>(empfohlen)</span></span>
+        <h2>Hörer-Symbol im Header</h2>
+        <p>Ein ruhiges Hörer-Symbol sitzt im Header zwischen „Projekt starten“ und dem Menü. Antippen klappt direkt darunter eine schmale Zeile auf: „Anrufen · +49 1520 4388945“ und „Hier antwortet unser KI-Assistent“. Der Einstieg bleibt sonst unverändert, und die Nummer ist sofort erreichbar.</p>
+        <span class="open">V2.0 am Handy testen <i aria-hidden="true">›</i></span>
+      </span>
+    </a>
+    <a class="card" href="./v2-1/">
+      <span class="shot"><img src="./v2-1-gescrollt.png" alt="V2.1: kompakte Anruf-Kachel unten rechts nach leichtem Scrollen" width="390" height="844"></span>
+      <span class="body">
+        <span class="ver"><b>V2.1</b><span></span></span>
+        <h2>Kompakte Kachel unten rechts</h2>
+        <p>Header und Hero bleiben unverändert. Nach etwa 120 px Scrollen erscheint unten rechts eine kleine weiße Kachel mit Hörer, „Anrufen“ und „KI-Assistent“. Solange der Cookie-Hinweis offen ist oder das Menü offen ist, bleibt sie ausgeblendet. Ein Tipp wählt direkt.</p>
+        <span class="open">V2.1 am Handy testen <i aria-hidden="true">›</i></span>
+      </span>
+    </a>
+    <a class="card" href="./v2-2/">
+      <span class="shot"><img src="./v2-2-hero.png" alt="V2.2: ruhige Textzeile „Direkt anrufen“ unter dem Hero-Text" width="390" height="844"></span>
+      <span class="body">
+        <span class="ver"><b>V2.2</b><span></span></span>
+        <h2>Anruf im Menü plus Textzeile im Hero</h2>
+        <p>Kein schwebendes Element. Im aufgeklappten Menü steht ganz oben „Anrufen · +49 1520 4388945“ mit KI-Hinweis. Zusätzlich steht unter dem Hero-Text eine ruhige Textzeile: „Direkt anrufen: +49 1520 4388945 (KI-Assistent)“.</p>
+        <span class="open">V2.2 am Handy testen <i aria-hidden="true">›</i></span>
+      </span>
+    </a>
+  </div>
+</div>
+</body>
+</html>

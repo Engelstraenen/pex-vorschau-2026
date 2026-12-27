@@ -1,0 +1,127 @@
+# =====================================================================
+#  PROJEKT EX – .htaccess für IONOS Webhosting (Apache)
+#  Domain: https://projektex.de (ohne www, nur HTTPS)
+#  Stand Vollcheck 17.11.2026 (Branch rechtstexte-vollcheck-v1). Erst nach Eugens Freigabe hochladen.
+#  Nach Änderungen an Inline-Skripten: python3 tools/csp.py (aktualisiert CSP unten)
+# =====================================================================
+
+Options -Indexes -MultiViews
+ServerSignature Off
+AddDefaultCharset UTF-8
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # IONOS (Massen-Hosting): ohne RewriteBase landen relative Ziele im falschen Pfad -> 404 bei sauberen URLs
+  RewriteBase /
+
+  # 1) HTTP -> HTTPS und www -> ohne www (eine Variante, ein 301-Sprung)
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://projektex.de%{REQUEST_URI} [R=301,L,NE]
+
+  # 2) Interne Dateien nie ausliefern (Repo-Reste, Werkzeuge, Doku, Vorschauen)
+  RewriteRule (^|/)\.(?!well-known/) - [F,L]
+  RewriteRule ^(tools|docs|tests|node_modules|steak-seite|hq-showcase|agentur|\.github)(/|$) - [R=404,L]
+  RewriteRule ^vorschau/(rechtspruefung|projektex-bestellprozess|cursory|jonas-tempo|stimmen-frau|agenturfilm-social|orbit)(/|$) - [R=404,L]
+  RewriteRule ^vorschau/(.+\.html|[^/]+/?)$ - [R=404,L]
+  RewriteRule \.(md|py|map|lock|log|sh|yml|yaml|bak|orig|swp|sql|env|ini|dist)$ - [R=404,L]
+  RewriteRule ^(package(-lock)?\.json)$ - [R=404,L]
+
+  # 3) Alte Adressen dauerhaft umleiten
+  RewriteRule ^leistungen/ki-automatisierung(\.html)?$ /leistungen/automatisierung-chatbots [R=301,L]
+  RewriteRule ^leistungen/ki-werbeclips(\.html)?$ /leistungen/werbeclips [R=301,L]
+  RewriteRule ^widerruf(\.html)?/?$ /rechtliches [R=301,L]
+  RewriteRule ^demos/nivora-cockpit(\.html)?$ /demos/nivora-cockpit/ [R=301,L]
+
+  # Branchen-Hub: /branchen/ (mit Schraegstrich) -> /branchen, sonst stimmen relative Links nicht
+  RewriteRule ^branchen/$ /branchen [R=301,L]
+
+  # 3c) Schrägstrich-Variante von .html-Seiten auf die kanonische URL ohne Slash
+  #     (wie in Sitemap und Canonical). Sonst werden relative Pfade (../assets/, assets/)
+  #     gegen den falschen Ordner aufgelöst: ungestylt, 404, tote Demo-Links, Mega-Menü 500.
+  #     Echte Ordner mit eigenem Inhalt (/referenzen/, /referenzen/naniwa/, /demos/...) bleiben.
+  #     /branchen/ ist ein Ordner UND branchen.html – daher die Sonderregel direkt darüber.
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f [OR]
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+?)/$ /$1 [R=301,L,QSA,NE]
+  # Eisdiele ausgeblendet (Eugen 01.12.): EISWERK steht unter Gastronomie
+  RewriteRule ^branchen/website-eisdiele(\.html)?$ /branchen/website-gastronomie [R=301,L]
+
+  # 3b) .html-Doppel der Hauptseiten dauerhaft auf die saubere Adresse (SEO-Lauf 28.11.2026).
+  #     Nur Wurzel, leistungen/ und branchen/ sowie referenzen/index.html; Referenz-Websites und Demos behalten .html.
+  #     THE_REQUEST statt URI: greift nur bei echten Aufrufen, nicht nach der internen Umschreibung in 4) (keine Schleife).
+  RewriteCond %{THE_REQUEST} \s/+index\.html[?\s]
+  RewriteRule ^ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+referenzen/index\.html[?\s]
+  RewriteRule ^ /referenzen/ [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+(?!404\.html)((?:leistungen/|branchen/)?[^/?\s.]+)\.html[?\s]
+  RewriteRule ^ /%1 [R=301,L,NE]
+
+  # 3d) .html-Doppel der Sprachseiten auf die saubere URL (SEO-Lauf 08.12.2026)
+  RewriteCond %{THE_REQUEST} \s/+(en|tr|ru|ar|uk|zh|ja|ko|nl|fr)/index\.html[?\s]
+  RewriteRule ^ /%1/ [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+((?:en|tr|ru|ar|uk|zh|ja|ko|nl|fr)/[^/?\s.]+)\.html[?\s]
+  RewriteRule ^ /%1 [R=301,L,NE]
+
+  # 4) Saubere URLs: /faq -> faq.html (passend zu den Canonical-Tags).
+  #    Ohne "!-d": /branchen (Seite branchen.html UND Ordner branchen/) liefert die Seite statt 403.
+  # Demo-Unterseiten mit Schrägstrich (z. B. /referenzen/warmherz/foto-check/) auf die .html-Datei umleiten,
+  # sonst laden relative Pfade (assets/…) aus dem falschen Ordner
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^((?:referenzen|demos)/.+)/$ /$1.html [R=301,L]
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ /$1.html [L]
+</IfModule>
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  # HSTS: erst aktivieren, wenn HTTPS inkl. Zertifikat für projektex.de UND www.projektex.de sicher läuft.
+  # Start mit 1 Jahr. "preload" erst nach bewusster Entscheidung (schwer rückgängig zu machen).
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" "expr=%{HTTPS} == 'on'"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "accelerometer=(), autoplay=(self), camera=(), display-capture=(), fullscreen=(self), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-origin"
+  Header always unset X-Powered-By
+  Header unset X-Powered-By
+  # CSP-BEGIN
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-+4ANYJ9qG6cWprGwfEEjViN9MQoslveHPxCNdLW3sck=' 'sha256-+MgkWTXOQNa95+YQ5Bl3Lpw2VoeTE8bkK/RFfCtmFHw=' 'sha256-+VX3G12dFt1jtBcFFTXOSBouZFs965ilb9XYM4pY69s=' 'sha256-+crYv7lBQQ6ng2tTgxfX0ELrlhZaye6HYwppg69XQ+A=' 'sha256-/qps1YL1BFV1H8VmVhgzCB9xKUNB37iXBX9fPWWy/c4=' 'sha256-0u2uV9yreXKmQvj36g/z2eJhtNYK66lni1FPkDZcNFo=' 'sha256-1r7BlXp79TRgSbdRZ+y16crsYVv1PLkUd2rCoPnzPt0=' 'sha256-2jJN7shg2dYaXwJEZKqPjUvntFkwiIo384BBqQGunFw=' 'sha256-3JqcdyU1GsQ3GJ/yNH6MfO35HjK+cqFejd2pl8RK6PA=' 'sha256-43GIxX9zMC29oT74Zph+ezEh/psb/y2yDamwvr2WmJc=' 'sha256-6SYSAYD/XmJo0bydQxoSp4QK6ZYYKeTaHk5n2UTLR9s=' 'sha256-B7tdwna2T5tu2b+Z0FSSuI0toY0O0CpGCdwjP2POEGw=' 'sha256-CNU+TES1fwfjyxO7NL4qfGFWbfs9Aza1OJe9BB5V7wg=' 'sha256-DOSzzHudZur9nA1X6CXT0D99FkUpIK1eU5MLhvI9hEw=' 'sha256-Dl5Z8mpJBB3kCpv8R2a4u44JgdKSdNMt3khAqgv2d2k=' 'sha256-ECvHPdo9OHXnCVgaAjduCipb5OSD71g795oVbMo2WKQ=' 'sha256-GNH/OzHntoG96nZw+hCSKjYqkJ5NLSXTvXEReWSPJF8=' 'sha256-GVxAsdVGlIG/9zXBPmrZZmnepdwDUGMHDBnp0hvtR3o=' 'sha256-HYBE34cgbFO/KcZ2K42mC2SM/2nupCDLr4DeIukuHBg=' 'sha256-JAzApX1s+nHUeE80SbEqEAA0meeZ6FRWxhD2WgPltq0=' 'sha256-NG8xqvrKrX82LRSWTe54jx9hJYkJ+X9aWHJWybojydU=' 'sha256-NYQYEEdVfUYaWS8zawz+2W1gWHFaer3Yf9ULIKnByZc=' 'sha256-NmpeV0cAIcypkn8aOOAcNsStqLkqNSx3XKb1EJZJodg=' 'sha256-ORYTzHdG9jJqWlDOTrWg8cvAnrL+YPXKAFnyDkv7gAs=' 'sha256-RNg6aNXwAIwUNNBPPi8qHN39pmOyEsKGuTNUyj5HFeQ=' 'sha256-Symm267fVdNq4wf5Ss7rGsexJaE1wazWp3cUIiX7Uuw=' 'sha256-TJIdr008zHcxe3H6Uti7GTTPsVwkf+WlMOeEHTYQWyY=' 'sha256-TzArwCp3vAJuaANBOIxido9Xr2j0JECa1sZjcbAFw6Y=' 'sha256-UIwjyp3faflw9N/D2YFEHnac3B6YNWzkKGKsSL3C+Gw=' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk=' 'sha256-XWv8jt8V4DnuBj/WDiZe/pchIn5R2+VwkUueHoOxlKw=' 'sha256-XyOhsPULigCL1EjwRIG5fE5hsTY385aRPthFmNwovqw=' 'sha256-YgajWZKHIk46Iq7UKmltP83qyhOOaXNYVypn+jWHopE=' 'sha256-bXGm3pS68b3NjTx2y0oBE8PlaiwbAGZB7vpDMDapF3E=' 'sha256-cNHv8yFcGj0jAbF63XUEpxRmB6mXIgMOgwZGo8Dzm64=' 'sha256-efrZ1LH/yj4NotA+c+z4NdsTde1tAVi1NtoN+fiF3Ik=' 'sha256-gSo8CHPc7UB/SL32VV5xm23E6zdcrpLzR0W224zYK0E=' 'sha256-hjVn+IRsqvrt8bMHeAuDaoUehRtmyqdrzqX5qm/5igI=' 'sha256-ix+EkQSUCty6Gsdj0p12fjKOofZE1WpxXkfda/g9CKs=' 'sha256-kamv0hZoL2k5r+tdjQDMHCN6EK72ah7W1QKC5JhwFGY=' 'sha256-mDEqiZ+x3LgafqFt9F6eu/5sOR14oG7cXz7wfUqRyHg=' 'sha256-oK5yYEmfQ9aaAoKUi6pd6QUxFPivHimFIGmde/uBdzU=' 'sha256-qYXQWS4vgiv83lIoFZ+18xCS5CIwX6glAfbGAabTQ+4=' 'sha256-tailY8JBFgwNmdhLzbQ2iAuA80ZU19ZDvkmOYibwUZQ=' 'sha256-uT1Ct/Gj6XgRvySQbTdYT3pWMllix1mXAywjV99yKyQ=' 'sha256-vs9+pzqcNrXcb8XBunFuIivrkBFsUu9w8vDWUYtMvDY=' 'sha256-y1cNJ2gKSBJ/XO2IOHYXoz8mVC533X9dQnJnWC1M8Vc=' 'sha256-yqRxOYQ3BrFfGEzmGtfZx93y9FfPgR6s/Mmvgm0V21A=' 'sha256-z+vUOCn7r76JKSqm5W12EexkOH1518Qt5hcRm3Xu2mo=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; frame-src 'self' https://engelstraenen.github.io; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests; frame-ancestors 'none'"
+  # CSP-END
+
+  # Caching: HTML kurz, Assets lang
+  <FilesMatch "\.(html|php)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|mjs|json)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  # Medien und Schriften: 30 Tage (nicht alle Dateien haben ?v=, deshalb kein immutable)
+  <FilesMatch "\.(webp|avif|jpg|jpeg|png|gif|svg|ico|mp4|webm|woff|woff2|vtt)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType text/javascript .mjs
+  AddType image/webp .webp
+  AddType video/mp4 .mp4
+  AddType image/avif .avif
+  AddType font/woff2 .woff2
+</IfModule>
+
+# Kontaktformular: nur POST erlaubt (Prüfung zusätzlich in kontakt.php)
+<Files "kontakt.php">
+  <LimitExcept POST>
+    Require all denied
+  </LimitExcept>
+</Files>
