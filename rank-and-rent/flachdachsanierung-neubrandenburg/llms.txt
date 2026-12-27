@@ -1,0 +1,55 @@
+# Flachdachsanierung Neubrandenburg
+
+> Diese Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX für Flachdachsanierung in Neubrandenburg und Umgebung (Mecklenburgische Seenplatte). Sie erklärt, wann eine Sanierung sinnvoll ist, wie der Ablauf aussieht und worauf Sie bei der Auswahl eines Fachbetriebs achten sollten. Der Preis richtet sich nach Fläche, Zustand, Dämmung und Zugänglichkeit und wird vom ausführenden Betrieb als Angebot auf Anfrage erstellt. Die Anfrage stellen Sie über das 3-Schritt-Formular auf dieser Seite.
+
+## Überblick
+- Betreiber: PROJEKT EX (https://projektex.de/)
+- Art der Seite: unabhängige Anfrage- und Informationsseite, kein Handwerksbetrieb
+- Leistung: Flachdachsanierung
+- Region: Neubrandenburg, Mecklenburgische Seenplatte
+- Preis: Preis auf Anfrage
+- Status: Demo, nicht live geschaltet; Formular sendet keine Daten
+- Sprache: Deutsch
+
+## Fakten
+- Leistung: Flachdachsanierung, Flachdachabdichtung, Reparatur von Undichtigkeiten, Dachentwässerung
+- Gebiet: Neubrandenburg und Umgebung (Mecklenburgische Seenplatte)
+- Preis: Preis auf Anfrage – abhängig von Fläche, Zustand, Dämmung, Abdichtungsart und Zugänglichkeit
+- Ablauf: Anfrage → Besichtigung durch den Fachbetrieb → schriftliches Angebot → Ausführung
+- Anfrageweg: 3-Schritt-Formular auf dieser Seite
+- Betreiber: PROJEKT EX (projektex.de) – unabhängige Anfrage- und Informationsseite, kein Dachdeckerbetrieb
+
+## Leistungen
+- Flachdachsanierung: Erneuerung von Abdichtung, Gefälle und Anschlüssen, wenn das Dach altersbedingt oder durch Schäden nicht mehr zuverlässig dicht ist.
+- Flachdachabdichtung: Neue Abdichtungslagen, z. B. mit Bitumen- oder Kunststoffbahnen – die Wahl hängt von Untergrund, Nutzung und Anschlüssen ab.
+- Reparatur von Undichtigkeiten: Gezielte Instandsetzung bei Leckagen, Blasen, Rissen oder undichten Anschlüssen an Attika, Durchdringungen und Lichtkuppeln.
+- Dämmung im Zuge der Sanierung: Wenn das Dach ohnehin geöffnet wird, kann eine Verbesserung der Dämmung mitgeplant werden.
+- Dachentwässerung: Prüfung und Erneuerung von Abläufen, Notüberläufen und Dachrinnen, damit Wasser zuverlässig abfließt.
+- Wartung & Dachcheck: Regelmäßige Sichtprüfung von Abdichtung, Anschlüssen und Abläufen, um Schäden früh zu erkennen.
+
+## Ablauf
+1. Anfrage stellen: Sie beschreiben Dach, Problem und Zeitraum im 3-Schritt-Formular.
+2. Besichtigung: Ein Fachbetrieb sieht sich das Dach vor Ort an und prüft Abdichtung, Gefälle, Anschlüsse und Entwässerung.
+3. Schriftliches Angebot: Sie erhalten ein Angebot mit Leistungsumfang. Vergleichen Sie Aufbau, Material und Ausführung der Details.
+4. Ausführung & Abnahme: Der Betrieb führt die Arbeiten aus; anschließend wird das Dach gemeinsam abgenommen.
+
+## Häufige Fragen
+- Was kostet eine Flachdachsanierung in Neubrandenburg?
+  Einen pauschalen Preis gibt es nicht. Die Kosten hängen vor allem von Dachfläche, Zustand des vorhandenen Aufbaus, Dämmung, Abdichtungsart, Anschlüssen und Zugänglichkeit ab. Ein Fachbetrieb erstellt nach einer Besichtigung ein Angebot. Preis auf Anfrage.
+- Woran erkenne ich, dass mein Flachdach saniert werden muss?
+  Typische Hinweise sind feuchte Flecken an Decken, Blasen oder Risse in der Abdichtung, stehendes Wasser, lose oder spröde Anschlüsse und verstopfte Abläufe. Eine Begutachtung durch einen Fachbetrieb schafft Klarheit.
+- Wie läuft eine Anfrage über diese Seite ab?
+  Sie beschreiben Ihr Dach in drei kurzen Schritten. Im Demo-Betrieb wird die Anfrage nicht versendet. Nach einer Live-Schaltung kann sie an einen passenden regionalen Fachbetrieb weitergegeben werden, der sich zur Besichtigung meldet.
+- Ist diese Seite ein Dachdeckerbetrieb?
+  Nein. Die Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX. Die Ausführung erfolgt durch einen regionalen Fachbetrieb.
+- Welche Abdichtung ist für mein Flachdach geeignet?
+  Das hängt von Untergrund, Nutzung, Gefälle und Anschlüssen ab. Üblich sind unter anderem Bitumen- und Kunststoffbahnen. Die passende Lösung legt der Fachbetrieb nach der Besichtigung fest.
+- Kann die Dämmung bei der Sanierung verbessert werden?
+  Ja, wenn das Dach ohnehin geöffnet oder überarbeitet wird, kann eine Verbesserung der Dämmung mitgeplant werden. Ob und wie das sinnvoll ist, hängt vom vorhandenen Aufbau ab.
+- Für welche Orte ist die Anfrage gedacht?
+  Für Neubrandenburg und umliegende Orte in der Mecklenburgischen Seenplatte.
+
+## Wichtige Seiten
+- [Startseite](https://example.invalid/flachdachsanierung-neubrandenburg/)
+- [Impressum (Platzhalter)](https://example.invalid/flachdachsanierung-neubrandenburg/impressum.html)
+- [Datenschutz (Platzhalter)](https://example.invalid/flachdachsanierung-neubrandenburg/datenschutz.html)

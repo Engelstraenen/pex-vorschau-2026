@@ -1,0 +1,3 @@
+# Vorschau-Ebene Rank & Rent (PROJEKT EX) – reine Demo, nicht indexieren
+User-agent: *
+Disallow: /
