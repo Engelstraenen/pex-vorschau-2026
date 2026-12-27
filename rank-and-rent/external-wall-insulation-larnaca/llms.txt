@@ -1,0 +1,55 @@
+# External Wall Insulation Larnaca
+
+> This website is an independent enquiry and information page by PROJEKT EX for external wall insulation and facade cladding in Larnaca and the Larnaca District, Cyprus. External wall insulation means adding an insulation layer to the outside of the building walls. A common method is an external thermal insulation composite system, in which insulation boards are fixed to the wall, covered with a reinforced base coat and finished with render or another coating. Another option is a ventilated facade cladding, where cladding panels are mounted in front of the insulation with an air gap. This page explains the common system types, how a typical project works and what to check before choosing an installer. The price depends on the wall area, the insulation material and thickness, the condition of the existing walls, the finish, scaffolding and details around windows, balconies and the roof, and is quoted by the installer on request. You can send an enquiry using the 3-step form on this page.
+
+## Overview
+- Operator: PROJEKT EX (https://projektex.de/)
+- Type of page: independent enquiry and information page, not an installation company
+- Service: External Thermal Insulation / Facade Cladding
+- Area: Larnaca, Larnaca District
+- Price: price on request
+- Status: demo, not live; the form does not send any data
+- Language: English
+
+## Facts
+- Service: External wall insulation and facade cladding: composite insulation systems with render finish, ventilated cladding, repairs to existing facades
+- Area: Larnaca and the Larnaca District
+- Price: Price on request – depends on wall area, insulation material and thickness, wall condition, finish, scaffolding and details
+- Process: Enquiry → site survey by the installer → written quote → installation
+- How to enquire: 3-step form on this page
+- Operator: PROJEKT EX (projektex.de) – independent enquiry and information page, not an installation company
+
+## Services
+- External thermal insulation composite system: Insulation boards are fixed to the outside walls, covered with a reinforced base coat and finished with render or another coating.
+- Ventilated facade cladding: Cladding panels are mounted on a substructure in front of the insulation, leaving an air gap between insulation and cladding.
+- Facade renovation with insulation: If the exterior render needs renewal anyway, external insulation can be planned at the same time, as scaffolding and facade work are then combined.
+- Details around windows, balconies and roof: Window reveals, sills, balcony connections, downpipes and roof edges need to be adapted to the new wall thickness.
+- Insulation materials: Common materials include expanded polystyrene, mineral wool and mineral insulation boards. The suitable material depends on the wall, the requirements and the chosen finish.
+- Repair of existing insulated facades: Inspection and repair of cracks, damaged render, loose boards or moisture problems on previously insulated facades.
+
+## Process
+1. Send an enquiry: You describe the property, the project and the timing in the 3-step form.
+2. Site survey & planning: An installer inspects the walls, the existing finish and the details on site and explains which system suits the building.
+3. Written quote: You receive a quote with the insulation material, thickness, finish and scope. Compare the system, the details and what is included.
+4. Installation & handover: Scaffolding is erected, the insulation is fixed, reinforced and finished, and the work is checked together at the end.
+
+## Frequently asked questions
+- How much does external wall insulation in Larnaca cost?
+  There is no flat price. The cost depends mainly on the wall area, the insulation material and thickness, the condition of the existing walls, the finish, scaffolding and details around windows, balconies and the roof. An installer prepares a quote after a site survey. Price on request.
+- What is external wall insulation?
+  External wall insulation means adding an insulation layer to the outside of the building walls. It forms a continuous layer and can be finished with render or with cladding.
+- What is an external thermal insulation composite system?
+  It is a coordinated system in which insulation boards are fixed to the outside wall, covered with a reinforced base coat and finished with render or another coating.
+- What is the difference between a composite system and ventilated cladding?
+  In a composite system the insulation is finished directly with render. In a ventilated facade, cladding panels are mounted in front of the insulation with an air gap between them.
+- Can I stay in the house during the work?
+  Usually yes, because the work takes place outside. Scaffolding, noise and temporary restrictions around windows or entrances should be discussed with the installer in advance.
+- Do I need a permit for external wall insulation in Cyprus?
+  Requirements can depend on the building, the property and the planned work. Ask the installer and, if needed, the local authority before installation.
+- How does an enquiry through this page work?
+  You describe your project in three short steps. In demo mode the enquiry is not sent. After a live launch it can be passed on to a suitable local installer who contacts you about a site survey.
+
+## Key pages
+- [Home](https://example.invalid/external-wall-insulation-larnaca/)
+- [Legal notice (placeholder)](https://example.invalid/external-wall-insulation-larnaca/legal.html)
+- [Privacy notice (placeholder)](https://example.invalid/external-wall-insulation-larnaca/privacy.html)
