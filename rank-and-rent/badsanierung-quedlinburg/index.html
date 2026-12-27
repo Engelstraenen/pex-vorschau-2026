@@ -13,7 +13,10 @@
 <meta property="og:url" content="https://example.invalid/badsanierung-quedlinburg/">
 <meta property="og:image" content="https://example.invalid/badsanierung-quedlinburg/assets/images/badsanierung.jpg">
 <meta property="og:locale" content="de_DE">
-<meta name="theme-color" content="#0c356a">
+<meta name="theme-color" content="#131417">
+<link rel="preload" href="assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/images/badsanierung.jpg" as="image">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
@@ -172,26 +175,33 @@
 }
 </script>
 </head>
-<body data-market="DACH">
+<body data-market="DACH" data-theme="bath-stone">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <div class="topbar"><div class="wrap"><span><span class="topbar-tag">Demo-Modus</span>Unabhängige regionale Anfrage-Plattform von PROJEKT EX · Vorschau-Ansicht</span><span>Quedlinburg</span></div></div>
 <header class="site"><div class="wrap">
-<a class="logo" href="./"><span class="logo-main">Badsanierung Quedlinburg<span>.</span></span><span class="logo-sub">PROJEKT EX</span></a>
-<nav class="main" aria-label="Navigation"><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#entscheidung">Entscheidungshilfe</a><a href="#faq">FAQ</a><a class="btn" href="#anfrage">Anfrage starten &#8594;</a></nav>
+  <a class="logo" href="./"><span class="logo-main">Badsanierung Quedlinburg<span>.</span></span><span class="logo-sub">PROJEKT EX</span></a>
+  <nav class="main" aria-label="Navigation">
+    <a href="#erklaerung">Ablauf</a>
+    <a href="#leistungen">Leistungen</a>
+    <a href="#entscheidungshilfe">Entscheidungshilfe</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn header-cta" href="#anfrage">Anfrage starten &#8594;</a>
 </div></header>
 
 <main id="inhalt">
-<section class="hero">
-<div class="wrap hero-grid">
-  <div class="hero-left">
-    <p class="sec-eyebrow">01 / Badsanierung / Komplettbad-Sanierung &middot; Quedlinburg</p>
-    <h1>Badsanierung in Quedlinburg</h1>
-    <div class="cfg" id="anfrage" data-configurator data-direct-click="1" data-mode="demo" data-slug="badsanierung-quedlinburg" data-labels="{&quot;leistung&quot;: &quot;Leistung&quot;, &quot;objektart&quot;: &quot;Objekt&quot;, &quot;umfang&quot;: &quot;Umfang&quot;, &quot;zeitraum&quot;: &quot;Zeitraum&quot;, &quot;name&quot;: &quot;Name&quot;, &quot;email&quot;: &quot;E-Mail&quot;, &quot;phone&quot;: &quot;Telefon (optional)&quot;, &quot;ort&quot;: &quot;PLZ / Ort&quot;, &quot;message&quot;: &quot;Kurze Beschreibung (optional)&quot;}" data-edit="Auswahl ändern" data-sending="Wird übermittelt …" data-send-error="Die Übermittlung hat gerade nicht geklappt. Bitte prüfen Sie Ihre Angaben oder schreiben Sie direkt an kontakt@projektex.de.">
+<section class="hero" style="--hero-img:url('assets/images/badsanierung.jpg')">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-kicker">Badsanierung / Komplettbad-Sanierung &middot; Quedlinburg</div>
+        <h1>Badsanierung in Quedlinburg</h1>
+        <div class="cfg" id="anfrage" data-configurator data-direct-click="1" data-mode="demo" data-slug="badsanierung-quedlinburg" data-labels="{&quot;leistung&quot;: &quot;Leistung&quot;, &quot;objektart&quot;: &quot;Objekt&quot;, &quot;umfang&quot;: &quot;Umfang&quot;, &quot;zeitraum&quot;: &quot;Zeitraum&quot;, &quot;name&quot;: &quot;Name&quot;, &quot;email&quot;: &quot;E-Mail&quot;, &quot;phone&quot;: &quot;Telefon (optional)&quot;, &quot;ort&quot;: &quot;PLZ / Ort&quot;, &quot;message&quot;: &quot;Kurze Beschreibung (optional)&quot;}" data-edit="Auswahl ändern" data-sending="Wird übermittelt …" data-send-error="Die Übermittlung hat gerade nicht geklappt. Bitte prüfen Sie Ihre Angaben oder schreiben Sie direkt an kontakt@projektex.de.">
 <div class="cfg-head"><h2>Badsanierungs-Anfrage in 3 Schritten</h2><span class="badge">Demo-Modus</span></div>
 <div class="progress" aria-hidden="true"><span></span></div>
 <form novalidate aria-describedby="form-note">
 <div class="cfg-meta"><span class="step-ind">Schritt <b data-step-label>1/3</b></span><ul class="chips" data-chips hidden aria-label="Ihre Auswahl"></ul></div>
-<fieldset class="fstep"><legend>Schritt 1: Was suchen Sie?</legend><div class="opts"><label class="opt"><input type="radio" name="leistung" value="Komplettbad-Sanierung"><span class="dot" aria-hidden="true"></span><span>Komplettbad-Sanierung</span></label><label class="opt"><input type="radio" name="leistung" value="Teilsanierung / Badmodernisierung"><span class="dot" aria-hidden="true"></span><span>Teilsanierung / Badmodernisierung</span></label><label class="opt"><input type="radio" name="leistung" value="Bodengleiche Dusche statt Badewanne"><span class="dot" aria-hidden="true"></span><span>Bodengleiche Dusche statt Badewanne</span></label><label class="opt"><input type="radio" name="leistung" value="Barrierefreier Badumbau"><span class="dot" aria-hidden="true"></span><span>Barrierefreier Badumbau</span></label><label class="opt"><input type="radio" name="leistung" value="Ich bin unsicher"><span class="dot" aria-hidden="true"></span><span>Ich bin unsicher</span></label></div></fieldset><fieldset class="fstep" hidden><legend>Schritt 2: Wie soll das Bad saniert werden?</legend><div class="q" data-q="0"><p class="q-title">Objekt</p><div class="opts"><label class="opt"><input type="radio" name="objektart" value="Einfamilienhaus"><span class="dot" aria-hidden="true"></span><span>Einfamilienhaus</span></label><label class="opt"><input type="radio" name="objektart" value="Eigentumswohnung"><span class="dot" aria-hidden="true"></span><span>Eigentumswohnung</span></label><label class="opt"><input type="radio" name="objektart" value="Mietwohnung (Vermieter)"><span class="dot" aria-hidden="true"></span><span>Mietwohnung (Vermieter)</span></label><label class="opt"><input type="radio" name="objektart" value="Mehrfamilienhaus"><span class="dot" aria-hidden="true"></span><span>Mehrfamilienhaus</span></label><label class="opt"><input type="radio" name="objektart" value="Sonstiges"><span class="dot" aria-hidden="true"></span><span>Sonstiges</span></label></div></div><div class="q" data-q="1" hidden><p class="q-title">Umfang</p><div class="opts"><label class="opt"><input type="radio" name="umfang" value="Kleines Bad / Gäste-WC"><span class="dot" aria-hidden="true"></span><span>Kleines Bad / Gäste-WC</span></label><label class="opt"><input type="radio" name="umfang" value="Mittleres Bad"><span class="dot" aria-hidden="true"></span><span>Mittleres Bad</span></label><label class="opt"><input type="radio" name="umfang" value="Großes Bad"><span class="dot" aria-hidden="true"></span><span>Großes Bad</span></label><label class="opt"><input type="radio" name="umfang" value="Weiß ich noch nicht"><span class="dot" aria-hidden="true"></span><span>Weiß ich noch nicht</span></label></div></div><div class="q" data-q="2" hidden><p class="q-title">Gewünschter Zeitraum</p><div class="opts"><label class="opt"><input type="radio" name="zeitraum" value="So bald wie möglich"><span class="dot" aria-hidden="true"></span><span>So bald wie möglich</span></label><label class="opt"><input type="radio" name="zeitraum" value="In den nächsten 3 Monaten"><span class="dot" aria-hidden="true"></span><span>In den nächsten 3 Monaten</span></label><label class="opt"><input type="radio" name="zeitraum" value="In diesem Jahr"><span class="dot" aria-hidden="true"></span><span>In diesem Jahr</span></label><label class="opt"><input type="radio" name="zeitraum" value="Noch offen"><span class="dot" aria-hidden="true"></span><span>Noch offen</span></label></div></div></fieldset><fieldset class="fstep" hidden><legend>Schritt 3: Wie erreichen wir Sie?</legend><label class="fld" for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required>
+<fieldset class="fstep"><legend>Schritt 1: Was suchen Sie?</legend><div class="opts"><label class="opt"><input type="radio" name="leistung" value="Komplettbad-Sanierung"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Komplettbad-Sanierung</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="leistung" value="Teilsanierung / Badmodernisierung"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Teilsanierung / Badmodernisierung</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="leistung" value="Bodengleiche Dusche statt Badewanne"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Bodengleiche Dusche statt Badewanne</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="leistung" value="Barrierefreier Badumbau"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Barrierefreier Badumbau</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="leistung" value="Ich bin unsicher"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Ich bin unsicher</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label></div></fieldset><fieldset class="fstep" hidden><legend>Schritt 2: Wie soll das Bad saniert werden?</legend><div class="q" data-q="0"><p class="q-title">Objekt</p><div class="opts"><label class="opt"><input type="radio" name="objektart" value="Einfamilienhaus"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Einfamilienhaus</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="objektart" value="Eigentumswohnung"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Eigentumswohnung</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="objektart" value="Mietwohnung (Vermieter)"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Mietwohnung (Vermieter)</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="objektart" value="Mehrfamilienhaus"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Mehrfamilienhaus</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="objektart" value="Sonstiges"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Sonstiges</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label></div></div><div class="q" data-q="1" hidden><p class="q-title">Umfang</p><div class="opts"><label class="opt"><input type="radio" name="umfang" value="Kleines Bad / Gäste-WC"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Kleines Bad / Gäste-WC</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="umfang" value="Mittleres Bad"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Mittleres Bad</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="umfang" value="Großes Bad"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Großes Bad</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="umfang" value="Weiß ich noch nicht"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Weiß ich noch nicht</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label></div></div><div class="q" data-q="2" hidden><p class="q-title">Gewünschter Zeitraum</p><div class="opts"><label class="opt"><input type="radio" name="zeitraum" value="So bald wie möglich"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">So bald wie möglich</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="zeitraum" value="In den nächsten 3 Monaten"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">In den nächsten 3 Monaten</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="zeitraum" value="In diesem Jahr"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">In diesem Jahr</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label><label class="opt"><input type="radio" name="zeitraum" value="Noch offen"><span class="dot" aria-hidden="true"></span><span class="opt-lbl">Noch offen</span><span class="opt-arr" aria-hidden="true">&#8594;</span></label></div></div></fieldset><fieldset class="fstep" hidden><legend>Schritt 3: Wie erreichen wir Sie?</legend><label class="fld" for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required>
 <label class="fld" for="f-email">E-Mail *</label><input id="f-email" name="email" type="email" autocomplete="email" required>
 <label class="fld" for="f-phone">Telefon (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
 <label class="fld" for="f-ort">PLZ / Ort *</label><input id="f-ort" name="ort" type="text" required>
@@ -205,138 +215,196 @@
 </form>
 <div class="result" hidden role="status"><h3>Vorschau-Zusammenfassung Ihrer Anfrage</h3><p>Dies ist eine Vorschau-Ansicht. Ihre Eingaben wurden nicht versendet und nicht gespeichert.</p><dl></dl><button type="button" class="btn ghost small" data-restart>Neue Anfrage starten</button></div>
 </div>
+      </div>
+      <aside class="hero-visual">
+        <figure class="hero-photo-card" style="margin:0">
+          <img src="assets/images/badsanierung.jpg" alt="Ausführungsbeispiel: Modernes Komplettbad mit bodengleicher Dusche" width="1280" height="720" loading="eager">
+          <figcaption class="hero-photo-cap"><b>Ausführungsbeispiel</b><span>Badsanierung / Komplettbad-Sanierung &middot; Quedlinburg</span></figcaption>
+        </figure>
+        <div class="hero-glass-card">
+          <p>Sie möchten Ihr Bad modernisieren oder komplett neu gestalten? Wählen Sie oben direkt aus, was Sie suchen – Ihre Anfrage kann an einen passenden regionalen Fachbetrieb weitergegeben werden.</p>
+          <ul class="hero-pts"><li>Unverbindliche Anfrage</li><li>Komplettbad, Teilsanierung &amp; barrierefreier Umbau verständlich erklärt</li><li>Preis auf Anfrage vom Fachbetrieb</li></ul>
+        </div>
+      </aside>
+    </div>
   </div>
-  <div class="hero-right">
-    <figure class="hero-visual">
-      <img src="assets/images/badsanierung.jpg" alt="Ausführungsbeispiel: Modernes Komplettbad mit bodengleicher Dusche" width="1280" height="720" fetchpriority="high">
-      <figcaption><strong>Ausführungsbeispiel</strong><span>Badsanierung / Komplettbad-Sanierung &middot; Quedlinburg</span></figcaption>
-    </figure>
-    <div class="hero-summary">
-      <p class="lead">Sie möchten Ihr Bad modernisieren oder komplett neu gestalten? Wählen Sie oben direkt aus, was Sie suchen – Ihre Anfrage kann an einen passenden regionalen Fachbetrieb weitergegeben werden.</p>
-      <ul class="points"><li>Unverbindliche Anfrage</li><li>Komplettbad, Teilsanierung &amp; barrierefreier Umbau verständlich erklärt</li><li>Preis auf Anfrage vom Fachbetrieb</li></ul>
+</section>
+
+<div class="metrics-strip">
+  <div class="wrap">
+    <div class="metrics-grid">
+      <div class="metric-cell"><span class="metric-lbl">Region</span><span class="metric-val">Quedlinburg, Landkreis Harz, Sachsen-Anhalt</span></div>
+      <div class="metric-cell"><span class="metric-lbl">Ablauf</span><span class="metric-val">3 Schritte · ca. 30 Sek.</span></div>
+      <div class="metric-cell"><span class="metric-lbl">Vorqualifizierung</span><span class="metric-val">Strukturierte Bedarfs-Erfassung</span></div>
+      <div class="metric-cell"><span class="metric-lbl">Anfrage</span><span class="metric-val">Unverbindlich &amp; kostenlos</span></div>
     </div>
   </div>
 </div>
-<div class="trust-strip"><div class="wrap trust-grid">
-  <div class="trust-item"><span class="trust-lbl">REGION</span><span class="trust-val">Quedlinburg, Landkreis Harz, Sachsen-Anhalt</span></div>
-  <div class="trust-item"><span class="trust-lbl">ABLAUF</span><span class="trust-val">3 Schritte · ca. 30 Sek.</span></div>
-  <div class="trust-item"><span class="trust-lbl">QUALITÄT</span><span class="trust-val">Strukturierte Vorab-Erfassung</span></div>
-  <div class="trust-item"><span class="trust-lbl">ANFRAGE</span><span class="trust-val">Unverbindlich &amp; kostenlos</span></div>
-</div></div>
+
+<section class="sec sec-alt" id="ueberblick">
+  <div class="wrap">
+    <div class="overview-grid">
+      <div class="answer-callout">
+        <p class="sec-eyebrow">Kurzantwort</p>
+        <p>Diese Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX für Badsanierungen in Quedlinburg und der Umgebung im Harz. Bei einer Badsanierung wird ein bestehendes Badezimmer teilweise oder komplett erneuert – je nach Umfang gehören dazu der Rückbau des alten Bades, neue Wasser- und Abwasserleitungen, Abdichtung, Elektroinstallation, Fliesen, Sanitärobjekte wie Dusche, Badewanne, WC und Waschtisch sowie Heizung und Lüftung. Häufige Wünsche sind eine bodengleiche Dusche, ein barrierefreier Badumbau oder ein Komplettbad aus einer Hand. Diese Seite erklärt die Möglichkeiten, den Ablauf und worauf Sie bei Angeboten achten sollten. Der Preis richtet sich nach Badgröße, Umfang der Arbeiten, Zustand von Leitungen und Untergrund, Ausstattung und gewünschtem Standard und wird vom ausführenden Fachbetrieb nach Besichtigung als Angebot auf Anfrage erstellt. Die Anfrage stellen Sie über die Auswahl in 3 Schritten auf dieser Seite.</p>
+      </div>
+      <div class="overview-photo">
+        <img src="assets/images/badsanierung.jpg" alt="Ausführungsbeispiel: Modernes Komplettbad mit bodengleicher Dusche" width="1280" height="720" loading="lazy">
+        <span class="overview-tag">Ausführungsbeispiel &middot; Quedlinburg</span>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="sec warm" id="erklaerung"><div class="wrap">
-<div class="answer-bar" id="kurzantwort"><strong class="lbl">Kurzantwort</strong><p>Diese Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX für Badsanierungen in Quedlinburg und der Umgebung im Harz. Bei einer Badsanierung wird ein bestehendes Badezimmer teilweise oder komplett erneuert – je nach Umfang gehören dazu der Rückbau des alten Bades, neue Wasser- und Abwasserleitungen, Abdichtung, Elektroinstallation, Fliesen, Sanitärobjekte wie Dusche, Badewanne, WC und Waschtisch sowie Heizung und Lüftung. Häufige Wünsche sind eine bodengleiche Dusche, ein barrierefreier Badumbau oder ein Komplettbad aus einer Hand. Diese Seite erklärt die Möglichkeiten, den Ablauf und worauf Sie bei Angeboten achten sollten. Der Preis richtet sich nach Badgröße, Umfang der Arbeiten, Zustand von Leitungen und Untergrund, Ausstattung und gewünschtem Standard und wird vom ausführenden Fachbetrieb nach Besichtigung als Angebot auf Anfrage erstellt. Die Anfrage stellen Sie über die Auswahl in 3 Schritten auf dieser Seite.</p></div>
-<div class="sec-head">
-  <div><p class="sec-eyebrow">02 / SO FUNKTIONIERT ES</p><h2>Von der Auswahl zur passenden Fachbetrieb-Rückmeldung.</h2></div>
-  <p class="sec-lead">Statt endloser Telefonate erfassen Sie die wichtigsten Eckdaten in wenigen Klicks – klar strukturiert für eine fundierte Ersteinschätzung.</p>
-</div>
-<div class="explainer-box reveal" data-explainer>
+<section class="sec sec-dark" id="erklaerung">
+  <div class="wrap">
+    <div class="sec-head-split">
+      <div>
+        <p class="sec-eyebrow">02 / SO FUNKTIONIERT ES</p>
+        <h2>Von der Auswahl zur passenden Fachbetrieb-Rückmeldung.</h2>
+        <p class="sec-sub">Statt endloser Telefonate erfassen Sie die wichtigsten Eckdaten in wenigen Klicks – klar strukturiert für eine fundierte Ersteinschätzung.</p>
+      </div>
+    </div>
+    <div class="explainer-box" data-explainer>
 <div class="exp-tabs" role="tablist" aria-label="Von der Auswahl zur passenden Fachbetrieb-Rückmeldung."><button type="button" class="exp-tab is-active" data-exp-tab role="tab" aria-selected="true" data-title="Bedarf in 30 Sek. wählen" data-body="Sie wählen Art des Vorhabens, Umfang und Zeitrahmen direkt per Klick aus – ohne lange Textfelder."><span class="exp-num">01</span><h3>Bedarf in 30 Sek. wählen</h3><p>Sie wählen Art des Vorhabens, Umfang und Zeitrahmen direkt per Klick aus – ohne lange Textfelder.</p><div class="exp-bar" aria-hidden="true"><span></span></div></button><button type="button" class="exp-tab" data-exp-tab role="tab" aria-selected="false" data-title="Strukturierte Prüfung" data-body="Ihre Angaben werden übersichtlich gebündelt, damit der regionale Fachbetrieb sofort alle relevanten Eckpunkte sieht."><span class="exp-num">02</span><h3>Strukturierte Prüfung</h3><p>Ihre Angaben werden übersichtlich gebündelt, damit der regionale Fachbetrieb sofort alle relevanten Eckpunkte sieht.</p><div class="exp-bar" aria-hidden="true"><span></span></div></button><button type="button" class="exp-tab" data-exp-tab role="tab" aria-selected="false" data-title="Direkte Rückmeldung" data-body="Ein passender Betrieb aus der Region meldet sich direkt bei Ihnen für Rückfragen, Vor-Ort-Termin oder Angebot."><span class="exp-num">03</span><h3>Direkte Rückmeldung</h3><p>Ein passender Betrieb aus der Region meldet sich direkt bei Ihnen für Rückfragen, Vor-Ort-Termin oder Angebot.</p><div class="exp-bar" aria-hidden="true"><span></span></div></button></div>
 <div class="exp-stage">
   <div class="exp-stage-top"><span>PROJEKT EX &middot; SYSTEM</span><span data-exp-counter>01 / 03</span></div>
-  <svg class="exp-svg" viewBox="0 0 540 210" role="img" aria-label="Von der Auswahl zur passenden Fachbetrieb-Rückmeldung.">
-<defs><linearGradient id="rrLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#d95d1e"></stop><stop offset="100%" stop-color="#38bdf8"></stop></linearGradient></defs>
-<line x1="95" y1="92" x2="445" y2="92" stroke="rgba(255,255,255,0.22)" stroke-width="2" stroke-dasharray="6 6"></line>
+  <svg class="exp-svg" viewBox="0 0 540 206" role="img" aria-label="Von der Auswahl zur passenden Fachbetrieb-Rückmeldung.">
+<defs><linearGradient id="rrLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="var(--accent)"></stop><stop offset="100%" stop-color="var(--accent-glow)"></stop></linearGradient></defs>
+<line x1="95" y1="92" x2="445" y2="92" stroke="rgba(255,255,255,0.2)" stroke-width="2" stroke-dasharray="6 6"></line>
 <line x1="95" y1="92" x2="445" y2="92" stroke="url(#rrLine)" stroke-width="3"></line>
 <g class="exp-node is-on" data-exp-node="0">
-  <rect x="28" y="42" width="134" height="100" rx="8" fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.35)"></rect>
-  <circle cx="95" cy="74" r="16" fill="#d95d1e"></circle>
+  <rect x="26" y="40" width="138" height="104" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)"></rect>
+  <circle cx="95" cy="74" r="17" fill="var(--accent)"></circle>
   <text x="95" y="79" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">01</text>
-  <text x="95" y="116" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Vorauswahl</text>
+  <text x="95" y="118" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Vorauswahl</text>
 </g>
 <g class="exp-node" data-exp-node="1">
-  <rect x="203" y="42" width="134" height="100" rx="8" fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.35)"></rect>
-  <circle class="exp-pulse" cx="270" cy="74" r="22" fill="none" stroke="#38bdf8" stroke-width="1.5"></circle>
-  <circle cx="270" cy="74" r="16" fill="#0ea5e9"></circle>
-  <text x="270" y="79" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">02</text>
-  <text x="270" y="116" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Prüfung</text>
+  <rect x="201" y="40" width="138" height="104" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)"></rect>
+  <circle class="exp-pulse" cx="270" cy="74" r="23" fill="none" stroke="var(--accent-glow)" stroke-width="1.5"></circle>
+  <circle cx="270" cy="74" r="17" fill="var(--accent-glow)"></circle>
+  <text x="270" y="79" text-anchor="middle" fill="#111318" font-size="12" font-weight="800">02</text>
+  <text x="270" y="118" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Prüfung</text>
 </g>
 <g class="exp-node" data-exp-node="2">
-  <rect x="378" y="42" width="134" height="100" rx="8" fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.35)"></rect>
-  <circle cx="445" cy="74" r="16" fill="#10b981"></circle>
+  <rect x="376" y="40" width="138" height="104" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.28)"></rect>
+  <circle cx="445" cy="74" r="17" fill="#10b981"></circle>
   <text x="445" y="79" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">03</text>
-  <text x="445" y="116" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Fachbetrieb</text>
+  <text x="445" y="118" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Fachbetrieb</text>
 </g>
 </svg>
   <div class="exp-caption"><strong data-exp-title>Bedarf in 30 Sek. wählen</strong><span data-exp-body>Sie wählen Art des Vorhabens, Umfang und Zeitrahmen direkt per Klick aus – ohne lange Textfelder.</span></div>
 </div>
 </div>
-</div></section>
+  </div>
+</section>
 
-<section class="sec" id="leistungen"><div class="wrap">
-<div class="sec-head">
-  <div><p class="sec-eyebrow">03 / LEISTUNGSBEREICHE</p><h2>Leistungen rund um die Badsanierung</h2></div>
-  <p class="sec-lead">Sie möchten Ihr Bad modernisieren oder komplett neu gestalten? Wählen Sie oben direkt aus, was Sie suchen – Ihre Anfrage kann an einen passenden regionalen Fachbetrieb weitergegeben werden.</p>
-</div>
-<div class="svc-layout">
-  <div class="svc-list reveal"><article class="svc-item"><div class="svc-idx" aria-hidden="true">01</div><div><h3>Komplettbad-Sanierung</h3><p>Das alte Bad wird zurückgebaut und von Grund auf neu aufgebaut: Leitungen, Abdichtung, Elektro, Fliesen, Sanitärobjekte und Beleuchtung.</p></div></article><article class="svc-item"><div class="svc-idx" aria-hidden="true">02</div><div><h3>Teilsanierung und Badmodernisierung</h3><p>Einzelne Bereiche werden erneuert, zum Beispiel Dusche, Waschtisch, Armaturen, Fliesen oder Beleuchtung, ohne das gesamte Bad zu entkernen.</p></div></article><article class="svc-item"><div class="svc-idx" aria-hidden="true">03</div><div><h3>Bodengleiche Dusche statt Badewanne</h3><p>Eine Badewanne kann durch eine bodengleiche oder flache Dusche ersetzt werden. Dafür müssen Ablauf, Gefälle und Abdichtung passend geplant werden.</p></div></article><article class="svc-item"><div class="svc-idx" aria-hidden="true">04</div><div><h3>Barrierefreier Badumbau</h3><p>Breitere Bewegungsflächen, bodengleiche Dusche, Haltegriffe und ein unterfahrbarer Waschtisch können das Bad im Alter oder bei Einschränkungen leichter nutzbar machen.</p></div></article><article class="svc-item"><div class="svc-idx" aria-hidden="true">05</div><div><h3>Sanitärinstallation und Leitungen</h3><p>Erneuerung von Wasser- und Abwasserleitungen, Anschlüssen, Vorwandinstallation und Armaturen durch einen Sanitärfachbetrieb.</p></div></article><article class="svc-item"><div class="svc-idx" aria-hidden="true">06</div><div><h3>Fliesen, Abdichtung und Badheizung</h3><p>Neue Wand- und Bodenfliesen, Abdichtung im Nassbereich sowie Handtuchheizkörper oder Fußbodenheizung im Bad können mitgeplant werden.</p></div></article></div>
-  <aside class="svc-aside reveal">
-    <div class="svc-photo">
-      <img src="assets/images/badsanierung.jpg" alt="Ausführungsbeispiel: Modernes Komplettbad mit bodengleicher Dusche" width="1280" height="720" loading="lazy">
-      <div class="svc-photo-cap"><strong>Badsanierung / Komplettbad-Sanierung &middot; Quedlinburg</strong>Wählen Sie oben Ihren Bedarf per Direkt-Klick – unverbindlich und ohne Verpflichtung.</div>
+<section class="sec" id="leistungen">
+  <div class="wrap">
+    <div class="sec-head-split">
+      <div>
+        <p class="sec-eyebrow">03 / LEISTUNGSBEREICHE</p>
+        <h2>Leistungen rund um die Badsanierung</h2>
+      </div>
     </div>
-    <a class="btn accent" href="#anfrage">Unverbindlich anfragen &#8594;</a>
-  </aside>
-</div>
-</div></section>
+    <div class="svc-grid"><article class="svc-card"><div class="svc-idx" aria-hidden="true">01</div><h3>Komplettbad-Sanierung</h3><p>Das alte Bad wird zurückgebaut und von Grund auf neu aufgebaut: Leitungen, Abdichtung, Elektro, Fliesen, Sanitärobjekte und Beleuchtung.</p></article><article class="svc-card"><div class="svc-idx" aria-hidden="true">02</div><h3>Teilsanierung und Badmodernisierung</h3><p>Einzelne Bereiche werden erneuert, zum Beispiel Dusche, Waschtisch, Armaturen, Fliesen oder Beleuchtung, ohne das gesamte Bad zu entkernen.</p></article><article class="svc-card"><div class="svc-idx" aria-hidden="true">03</div><h3>Bodengleiche Dusche statt Badewanne</h3><p>Eine Badewanne kann durch eine bodengleiche oder flache Dusche ersetzt werden. Dafür müssen Ablauf, Gefälle und Abdichtung passend geplant werden.</p></article><article class="svc-card"><div class="svc-idx" aria-hidden="true">04</div><h3>Barrierefreier Badumbau</h3><p>Breitere Bewegungsflächen, bodengleiche Dusche, Haltegriffe und ein unterfahrbarer Waschtisch können das Bad im Alter oder bei Einschränkungen leichter nutzbar machen.</p></article><article class="svc-card"><div class="svc-idx" aria-hidden="true">05</div><h3>Sanitärinstallation und Leitungen</h3><p>Erneuerung von Wasser- und Abwasserleitungen, Anschlüssen, Vorwandinstallation und Armaturen durch einen Sanitärfachbetrieb.</p></article><article class="svc-card"><div class="svc-idx" aria-hidden="true">06</div><h3>Fliesen, Abdichtung und Badheizung</h3><p>Neue Wand- und Bodenfliesen, Abdichtung im Nassbereich sowie Handtuchheizkörper oder Fußbodenheizung im Bad können mitgeplant werden.</p></article></div>
+    <div class="svc-cta-strip">
+      <div>
+        <strong>Badsanierung Quedlinburg</strong>
+        <span>Wählen Sie oben Ihren Bedarf per Direkt-Klick – unverbindlich und ohne Verpflichtung.</span>
+      </div>
+      <a class="btn accent" href="#anfrage">Unverbindlich anfragen &#8594;</a>
+    </div>
+  </div>
+</section>
 
-<section class="sec alt" id="fakten"><div class="wrap reveal">
-<p class="sec-eyebrow">04 / AUF EINEN BLICK</p>
-<h2>Auf einen Blick</h2>
-<table><thead><tr><th>Punkt</th><th>Angabe</th></tr></thead><tbody><tr><td>Leistung</td><td>Badsanierung: Komplettbad-Sanierung, Teilsanierung, bodengleiche Dusche statt Badewanne, barrierefreier Badumbau, neue Sanitärinstallation und Fliesen</td></tr><tr><td>Gebiet</td><td>Quedlinburg und Umgebung im Harz, Sachsen-Anhalt</td></tr><tr><td>Preis</td><td>Preis auf Anfrage – abhängig von Badgröße, Umfang, Zustand von Leitungen und Untergrund, Ausstattung und gewünschtem Standard</td></tr><tr><td>Ablauf</td><td>Anfrage → Besichtigung und Beratung durch den Fachbetrieb → Planung und schriftliches Angebot → Ausführung → Abnahme</td></tr><tr><td>Anfrageweg</td><td>Auswahl in 3 Schritten auf dieser Seite</td></tr><tr><td>Betreiber</td><td>PROJEKT EX (projektex.de) – unabhängige Anfrage- und Informationsseite, kein ausführender Fachbetrieb</td></tr></tbody></table>
-</div></section>
+<section class="sec sec-alt" id="ablauf">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-eyebrow">06 / PROJEKTABLAUF</p>
+      <h2>Typischer Ablauf vom Erstkontakt bis zur Umsetzung</h2>
+    </div>
+    <ol class="proc-grid"><li><h3>Anfrage stellen</h3><p>Sie wählen Vorhaben, Umfang und Zeitraum in der Auswahl auf dieser Seite und hinterlassen Ihre Kontaktdaten.</p></li><li><h3>Besichtigung &amp; Beratung</h3><p>Ein Fachbetrieb sieht sich das Bad vor Ort an, prüft Leitungen, Untergrund und Maße und bespricht Ihre Wünsche zur Ausstattung.</p></li><li><h3>Planung &amp; schriftliches Angebot</h3><p>Sie erhalten eine Planung und ein Angebot mit Leistungsumfang, Materialien und Ausstattung. Vergleichen Sie, welche Gewerke und Nebenarbeiten enthalten sind.</p></li><li><h3>Ausführung &amp; Abnahme</h3><p>Das alte Bad wird zurückgebaut, Leitungen, Abdichtung, Fliesen und Sanitärobjekte werden eingebaut. Zum Abschluss wird das Bad gemeinsam abgenommen.</p></li></ol>
+  </div>
+</section>
 
-<section class="sec" id="eignung"><div class="wrap reveal">
-<p class="sec-eyebrow">05 / EIGNUNG</p>
-<div class="two">
-  <div class="panel yes"><h3>Wann diese Anfrage sinnvoll ist</h3><ul class="list"><li>Eigentümer von Häusern und Wohnungen in Quedlinburg, die ihr Bad sanieren oder modernisieren möchten</li><li>Eigentümer, die ein Komplettbad aus einer Hand planen und mehrere Gewerke koordinieren lassen möchten</li><li>Eigentümer, die eine Badewanne durch eine bodengleiche Dusche ersetzen oder das Bad barrierefrei umbauen möchten</li><li>Vermieter, die ein Bad in einer Mietwohnung vor der Neuvermietung erneuern möchten</li></ul></div>
-  <div class="panel no"><h3>Wann ein anderer Weg besser passt</h3><ul class="list"><li>Akute Notfälle wie Rohrbruch oder Wasserschaden – hier bitte direkt einen Sanitär-Notdienst kontaktieren</li><li>Kauf einzelner Sanitärprodukte oder Baumaterialien zur Selbstmontage</li><li>Reine Reparaturen an einzelnen Armaturen oder Abflüssen (bitte im Formular trotzdem kurz beschreiben)</li></ul></div>
-</div>
-</div></section>
+<section class="sec" id="entscheidungshilfe">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-eyebrow">04 / AUF EINEN BLICK</p>
+      <h2>Auf einen Blick</h2>
+    </div>
+    <div class="facts-grid"><div class="fact-tile"><span class="fact-k">Leistung</span><div class="fact-v">Badsanierung: Komplettbad-Sanierung, Teilsanierung, bodengleiche Dusche statt Badewanne, barrierefreier Badumbau, neue Sanitärinstallation und Fliesen</div></div><div class="fact-tile"><span class="fact-k">Gebiet</span><div class="fact-v">Quedlinburg und Umgebung im Harz, Sachsen-Anhalt</div></div><div class="fact-tile"><span class="fact-k">Preis</span><div class="fact-v">Preis auf Anfrage – abhängig von Badgröße, Umfang, Zustand von Leitungen und Untergrund, Ausstattung und gewünschtem Standard</div></div><div class="fact-tile"><span class="fact-k">Ablauf</span><div class="fact-v">Anfrage → Besichtigung und Beratung durch den Fachbetrieb → Planung und schriftliches Angebot → Ausführung → Abnahme</div></div><div class="fact-tile"><span class="fact-k">Anfrageweg</span><div class="fact-v">Auswahl in 3 Schritten auf dieser Seite</div></div><div class="fact-tile"><span class="fact-k">Betreiber</span><div class="fact-v">PROJEKT EX (projektex.de) – unabhängige Anfrage- und Informationsseite, kein ausführender Fachbetrieb</div></div></div>
 
-<section class="sec alt" id="ablauf"><div class="wrap reveal">
-<p class="sec-eyebrow">06 / PROJEKTABLAUF</p>
-<h2>Typischer Ablauf vom Erstkontakt bis zur Umsetzung</h2>
-<ol class="steps"><li><h3>Anfrage stellen</h3><p>Sie wählen Vorhaben, Umfang und Zeitraum in der Auswahl auf dieser Seite und hinterlassen Ihre Kontaktdaten.</p></li><li><h3>Besichtigung &amp; Beratung</h3><p>Ein Fachbetrieb sieht sich das Bad vor Ort an, prüft Leitungen, Untergrund und Maße und bespricht Ihre Wünsche zur Ausstattung.</p></li><li><h3>Planung &amp; schriftliches Angebot</h3><p>Sie erhalten eine Planung und ein Angebot mit Leistungsumfang, Materialien und Ausstattung. Vergleichen Sie, welche Gewerke und Nebenarbeiten enthalten sind.</p></li><li><h3>Ausführung &amp; Abnahme</h3><p>Das alte Bad wird zurückgebaut, Leitungen, Abdichtung, Fliesen und Sanitärobjekte werden eingebaut. Zum Abschluss wird das Bad gemeinsam abgenommen.</p></li></ol>
-</div></section>
+    <div class="fit-grid">
+      <div class="fit-card is-yes">
+        <p class="sec-eyebrow">05 / EIGNUNG</p>
+        <h3>Wann diese Anfrage sinnvoll ist</h3>
+        <ul class="fit-list"><li>Eigentümer von Häusern und Wohnungen in Quedlinburg, die ihr Bad sanieren oder modernisieren möchten</li><li>Eigentümer, die ein Komplettbad aus einer Hand planen und mehrere Gewerke koordinieren lassen möchten</li><li>Eigentümer, die eine Badewanne durch eine bodengleiche Dusche ersetzen oder das Bad barrierefrei umbauen möchten</li><li>Vermieter, die ein Bad in einer Mietwohnung vor der Neuvermietung erneuern möchten</li></ul>
+      </div>
+      <div class="fit-card is-no">
+        <p class="sec-eyebrow">05 / EIGNUNG</p>
+        <h3>Wann ein anderer Weg besser passt</h3>
+        <ul class="fit-list"><li>Akute Notfälle wie Rohrbruch oder Wasserschaden – hier bitte direkt einen Sanitär-Notdienst kontaktieren</li><li>Kauf einzelner Sanitärprodukte oder Baumaterialien zur Selbstmontage</li><li>Reine Reparaturen an einzelnen Armaturen oder Abflüssen (bitte im Formular trotzdem kurz beschreiben)</li></ul>
+      </div>
+    </div>
 
-<section class="sec" id="entscheidung"><div class="wrap reveal">
-<p class="sec-eyebrow">07 / ENTSCHEIDUNGSHILFE</p>
-<h2>Entscheidungshilfe für Ihr Vorhaben</h2>
-<table><thead><tr><th>Situation</th><th>Einordnung</th></tr></thead><tbody><tr><td>Das Bad ist in die Jahre gekommen und soll komplett neu werden</td><td>Eine Komplettbad-Sanierung mit Rückbau, neuen Leitungen, Abdichtung und neuer Ausstattung kommt in Frage.</td></tr><tr><td>Nur einzelne Teile sind veraltet, der Rest ist noch in Ordnung</td><td>Eine Teilsanierung, etwa neue Dusche, Waschtisch oder Fliesen, kann ausreichen.</td></tr><tr><td>Die Badewanne wird kaum genutzt und der Einstieg ist beschwerlich</td><td>Der Umbau zu einer bodengleichen oder flachen Dusche kann den Einstieg erleichtern.</td></tr><tr><td>Das Bad soll auch im Alter oder bei Einschränkungen gut nutzbar sein</td><td>Ein barrierefreier Badumbau mit Bewegungsflächen, Haltegriffen und bodengleicher Dusche sollte geprüft werden.</td></tr><tr><td>Leitungen oder Abdichtung sind alt oder es gab schon Feuchtigkeit</td><td>Dann sollte der Fachbetrieb bei der Besichtigung prüfen, ob Leitungen und Abdichtung mit erneuert werden müssen.</td></tr></tbody></table>
-</div></section>
+    <div class="sec-head" style="margin-top:44px">
+      <p class="sec-eyebrow">07 / ENTSCHEIDUNGSHILFE</p>
+      <h2>Entscheidungshilfe für Ihr Vorhaben</h2>
+    </div>
+    <div class="dec-grid"><article class="dec-card"><strong>Das Bad ist in die Jahre gekommen und soll komplett neu werden</strong><p>Eine Komplettbad-Sanierung mit Rückbau, neuen Leitungen, Abdichtung und neuer Ausstattung kommt in Frage.</p></article><article class="dec-card"><strong>Nur einzelne Teile sind veraltet, der Rest ist noch in Ordnung</strong><p>Eine Teilsanierung, etwa neue Dusche, Waschtisch oder Fliesen, kann ausreichen.</p></article><article class="dec-card"><strong>Die Badewanne wird kaum genutzt und der Einstieg ist beschwerlich</strong><p>Der Umbau zu einer bodengleichen oder flachen Dusche kann den Einstieg erleichtern.</p></article><article class="dec-card"><strong>Das Bad soll auch im Alter oder bei Einschränkungen gut nutzbar sein</strong><p>Ein barrierefreier Badumbau mit Bewegungsflächen, Haltegriffen und bodengleicher Dusche sollte geprüft werden.</p></article><article class="dec-card"><strong>Leitungen oder Abdichtung sind alt oder es gab schon Feuchtigkeit</strong><p>Dann sollte der Fachbetrieb bei der Besichtigung prüfen, ob Leitungen und Abdichtung mit erneuert werden müssen.</p></article></div>
 
-<section class="sec alt" id="checkliste"><div class="wrap reveal">
-<p class="sec-eyebrow">08 / CHECKLISTE</p>
-<h2>Checkliste vor der Beauftragung</h2>
-<ul class="check"><li>Welche Arbeiten sind enthalten – Rückbau, Entsorgung, Leitungen, Abdichtung, Elektro, Fliesen, Sanitärobjekte, Malerarbeiten?</li><li>Welche Sanitärobjekte, Armaturen und Fliesen sind vorgesehen und wer liefert sie?</li><li>Wie werden Abdichtung im Nassbereich und Gefälle zur bodengleichen Dusche ausgeführt?</li><li>Sind Vorwandinstallation, Lüftung, Beleuchtung und Badheizung enthalten oder optional?</li><li>Wer koordiniert die beteiligten Gewerke, und gibt es einen festen Ansprechpartner?</li><li>Welcher Zeitplan ist vorgesehen und wie lange ist das Bad voraussichtlich nicht nutzbar?</li><li>Sind bei einem barrierefreien Umbau Fördermöglichkeiten möglich? Das sollte vor Beginn mit der zuständigen Stelle geklärt werden.</li></ul>
-</div></section>
+    <div class="chk-box">
+      <p class="sec-eyebrow">08 / CHECKLISTE</p>
+      <h3>Checkliste vor der Beauftragung</h3>
+      <ul class="chk-list"><li>Welche Arbeiten sind enthalten – Rückbau, Entsorgung, Leitungen, Abdichtung, Elektro, Fliesen, Sanitärobjekte, Malerarbeiten?</li><li>Welche Sanitärobjekte, Armaturen und Fliesen sind vorgesehen und wer liefert sie?</li><li>Wie werden Abdichtung im Nassbereich und Gefälle zur bodengleichen Dusche ausgeführt?</li><li>Sind Vorwandinstallation, Lüftung, Beleuchtung und Badheizung enthalten oder optional?</li><li>Wer koordiniert die beteiligten Gewerke, und gibt es einen festen Ansprechpartner?</li><li>Welcher Zeitplan ist vorgesehen und wie lange ist das Bad voraussichtlich nicht nutzbar?</li><li>Sind bei einem barrierefreien Umbau Fördermöglichkeiten möglich? Das sollte vor Beginn mit der zuständigen Stelle geklärt werden.</li></ul>
+    </div>
+  </div>
+</section>
 
-<section class="sec" id="region"><div class="wrap local reveal">
-<p class="sec-eyebrow">09 / REGION</p>
-<h2>Badsanierung in Quedlinburg</h2>
-<p>Quedlinburg ist eine Stadt im Landkreis Harz in Sachsen-Anhalt und bekannt für ihre historische Altstadt, die zusammen mit dem Schlossberg zum UNESCO-Welterbe gehört. Neben Neubauten gibt es viele ältere Wohngebäude, darunter Fachwerkhäuser. In Altbauten sind bei einer Badsanierung häufig auch Leitungen, Abdichtung und Untergrund zu prüfen.</p><p>Eine Badsanierung betrifft mehrere Gewerke, vor allem Sanitär, Fliesen, Elektro und oft Trockenbau. Viele Eigentümer wünschen sich deshalb einen Fachbetrieb, der die Arbeiten koordiniert.</p><p>Die Anfrageseite richtet sich an Eigentümer und Vermieter in Quedlinburg sowie in umliegenden Orten im Harz.</p>
-</div></section>
+<section class="sec sec-alt" id="lokal">
+  <div class="wrap">
+    <div class="local-banner" style="--hero-img:url('assets/images/badsanierung.jpg')">
+      <div>
+        <p class="sec-eyebrow">09 / REGION</p>
+        <h2>Badsanierung in Quedlinburg</h2>
+        <p>Quedlinburg ist eine Stadt im Landkreis Harz in Sachsen-Anhalt und bekannt für ihre historische Altstadt, die zusammen mit dem Schlossberg zum UNESCO-Welterbe gehört. Neben Neubauten gibt es viele ältere Wohngebäude, darunter Fachwerkhäuser. In Altbauten sind bei einer Badsanierung häufig auch Leitungen, Abdichtung und Untergrund zu prüfen.</p><p>Eine Badsanierung betrifft mehrere Gewerke, vor allem Sanitär, Fliesen, Elektro und oft Trockenbau. Viele Eigentümer wünschen sich deshalb einen Fachbetrieb, der die Arbeiten koordiniert.</p><p>Die Anfrageseite richtet sich an Eigentümer und Vermieter in Quedlinburg sowie in umliegenden Orten im Harz.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section class="sec alt" id="faq"><div class="wrap reveal">
-<p class="sec-eyebrow">10 / HÄUFIGE FRAGEN</p>
-<h2>Häufige Fragen</h2>
-<div class="faq-list"><details><summary>Was kostet eine Badsanierung in Quedlinburg?</summary><p>Einen pauschalen Preis gibt es nicht. Die Kosten hängen vor allem von Badgröße, Umfang der Arbeiten, Zustand von Leitungen und Untergrund, Ausstattung und gewünschtem Standard ab. Ein Fachbetrieb erstellt nach der Besichtigung ein Angebot. Preis auf Anfrage.</p></details><details><summary>Was ist der Unterschied zwischen Komplettsanierung und Teilsanierung?</summary><p>Bei einer Komplettsanierung wird das Bad zurückgebaut und vollständig neu aufgebaut, meist einschließlich Leitungen, Abdichtung und Fliesen. Bei einer Teilsanierung werden nur einzelne Bereiche erneuert, zum Beispiel Dusche, Waschtisch oder Armaturen.</p></details><details><summary>Kann eine Badewanne durch eine bodengleiche Dusche ersetzt werden?</summary><p>In vielen Bädern ist das möglich. Entscheidend sind unter anderem die Lage des Abflusses, die Aufbauhöhe des Bodens und die Abdichtung. Das sollte der Fachbetrieb bei der Besichtigung prüfen.</p></details><details><summary>Welche Gewerke sind an einer Badsanierung beteiligt?</summary><p>Meist sind Sanitärinstallation, Fliesenarbeiten und Elektroarbeiten beteiligt, häufig auch Trockenbau und Malerarbeiten. Manche Fachbetriebe koordinieren diese Gewerke und bieten das Bad aus einer Hand an.</p></details><details><summary>Wie lange dauert eine Badsanierung?</summary><p>Die Dauer hängt vom Umfang, vom Zustand des Bades und von der Verfügbarkeit der Gewerke ab. Einen Zeitplan sollte der Fachbetrieb im Angebot nennen.</p></details><details><summary>Wie läuft eine Anfrage über diese Seite ab?</summary><p>Sie wählen Ihr Vorhaben in drei kurzen Schritten. Im Demo-Betrieb wird die Anfrage nicht versendet. Nach einer Live-Schaltung kann sie an einen passenden regionalen Fachbetrieb weitergegeben werden, der sich zur Besichtigung meldet.</p></details><details><summary>Ist diese Seite ein ausführender Fachbetrieb?</summary><p>Nein. Die Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX. Die Ausführung erfolgt durch einen regionalen Fachbetrieb.</p></details></div>
-</div></section>
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-eyebrow">10 / HÄUFIGE FRAGEN</p>
+      <h2>Häufige Fragen</h2>
+    </div>
+    <div class="faq-list"><details><summary>Was kostet eine Badsanierung in Quedlinburg?</summary><p>Einen pauschalen Preis gibt es nicht. Die Kosten hängen vor allem von Badgröße, Umfang der Arbeiten, Zustand von Leitungen und Untergrund, Ausstattung und gewünschtem Standard ab. Ein Fachbetrieb erstellt nach der Besichtigung ein Angebot. Preis auf Anfrage.</p></details><details><summary>Was ist der Unterschied zwischen Komplettsanierung und Teilsanierung?</summary><p>Bei einer Komplettsanierung wird das Bad zurückgebaut und vollständig neu aufgebaut, meist einschließlich Leitungen, Abdichtung und Fliesen. Bei einer Teilsanierung werden nur einzelne Bereiche erneuert, zum Beispiel Dusche, Waschtisch oder Armaturen.</p></details><details><summary>Kann eine Badewanne durch eine bodengleiche Dusche ersetzt werden?</summary><p>In vielen Bädern ist das möglich. Entscheidend sind unter anderem die Lage des Abflusses, die Aufbauhöhe des Bodens und die Abdichtung. Das sollte der Fachbetrieb bei der Besichtigung prüfen.</p></details><details><summary>Welche Gewerke sind an einer Badsanierung beteiligt?</summary><p>Meist sind Sanitärinstallation, Fliesenarbeiten und Elektroarbeiten beteiligt, häufig auch Trockenbau und Malerarbeiten. Manche Fachbetriebe koordinieren diese Gewerke und bieten das Bad aus einer Hand an.</p></details><details><summary>Wie lange dauert eine Badsanierung?</summary><p>Die Dauer hängt vom Umfang, vom Zustand des Bades und von der Verfügbarkeit der Gewerke ab. Einen Zeitplan sollte der Fachbetrieb im Angebot nennen.</p></details><details><summary>Wie läuft eine Anfrage über diese Seite ab?</summary><p>Sie wählen Ihr Vorhaben in drei kurzen Schritten. Im Demo-Betrieb wird die Anfrage nicht versendet. Nach einer Live-Schaltung kann sie an einen passenden regionalen Fachbetrieb weitergegeben werden, der sich zur Besichtigung meldet.</p></details><details><summary>Ist diese Seite ein ausführender Fachbetrieb?</summary><p>Nein. Die Seite ist eine unabhängige Anfrage- und Informationsseite von PROJEKT EX. Die Ausführung erfolgt durch einen regionalen Fachbetrieb.</p></details></div>
+  </div>
+</section>
 
-<section class="sec"><div class="wrap">
-<div class="cta-band reveal">
-  <div><p class="sec-eyebrow">JETZT STARTEN</p><h2>Projekt strukturiert anfragen</h2><p>Wählen Sie oben Ihren Bedarf per Direkt-Klick – unverbindlich und ohne Verpflichtung.</p></div>
-  <a class="btn accent" href="#anfrage">Unverbindlich anfragen &#8594;</a>
-</div>
-<div class="partner"><strong>Unabhängige Anfrage-Plattform:</strong> Diese Website ist eine unabhängige Informations- und Anfrage-Plattform von PROJEKT EX (projektex.de) und kein einzelner Handwerksbetrieb. Aktuell Vorschau-Ansicht ohne Versand.</div>
-</div></section>
+<section class="sec sec-alt" style="padding-top:36px;padding-bottom:54px">
+  <div class="wrap">
+    <div class="cta-banner" style="--hero-img:url('assets/images/badsanierung.jpg')">
+      <div>
+        <p class="sec-eyebrow">JETZT STARTEN</p>
+        <h2>Projekt strukturiert anfragen</h2>
+        <p>Wählen Sie oben Ihren Bedarf per Direkt-Klick – unverbindlich und ohne Verpflichtung.</p>
+      </div>
+      <a class="btn accent" href="#anfrage">Unverbindlich anfragen &#8594;</a>
+    </div>
+    <div class="partner-bar">
+      <strong>Unabhängige Anfrage-Plattform:</strong> Diese Website ist eine unabhängige Informations- und Anfrage-Plattform von PROJEKT EX (projektex.de) und kein einzelner Handwerksbetrieb. Aktuell Vorschau-Ansicht ohne Versand.
+    </div>
+  </div>
+</section>
 </main>
 
 <footer><div class="wrap">
-  <div><strong>Badsanierung Quedlinburg</strong><span>PROJEKT EX · Engelstränen UG (haftungsbeschränkt) i. G. &middot; Stand: 2026-12-27</span></div>
-  <nav aria-label="Legal"><a href="https://projektex.de/" rel="noopener">projektex.de</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+  <div><strong>Badsanierung Quedlinburg</strong><span>PROJEKT EX &middot; Unabhängige Anfrage-Plattform &middot; 2026-12-27</span></div>
+  <nav><a href="https://projektex.de/" rel="noopener">projektex.de</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
 </div></footer>
 <script src="app.js" defer></script>
 </body>

@@ -1,19 +1,11 @@
 (() => {
   document.documentElement.classList.add("js");
 
-  const reveals = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && reveals.length) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => {
-        if (en.isIntersecting) {
-          en.target.classList.add("is-in");
-          io.unobserve(en.target);
-        }
-      });
-    }, { threshold: 0.08 });
-    reveals.forEach((el) => io.observe(el));
-  } else {
-    reveals.forEach((el) => el.classList.add("is-in"));
+  const header = document.querySelector("header.site");
+  if (header) {
+    const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 24);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
   }
 
   const expRoot = document.querySelector("[data-explainer]");
@@ -78,7 +70,7 @@
   const renderChips = () => {
     chips.innerHTML = "";
     const add = (name, goStep, goQ) => {
-      const checked = form.querySelector("input[name=\"" + name + "\"]:checked");
+      const checked = form.querySelector('input[name="' + name + '"]:checked');
       if (!checked) return;
       const li = document.createElement("li");
       const b = document.createElement("button");
@@ -93,10 +85,10 @@
       li.appendChild(b);
       chips.appendChild(li);
     };
-    const r0 = steps[0].querySelector("input[type=\"radio\"]");
+    const r0 = steps[0].querySelector('input[type="radio"]');
     if (r0) add(r0.name, 0, 0);
     qs.forEach((el, qi) => {
-      const r = el.querySelector("input[type=\"radio\"]");
+      const r = el.querySelector('input[type="radio"]');
       if (r) add(r.name, 1, qi);
     });
     chips.hidden = !chips.children.length;
@@ -134,7 +126,7 @@
     }, 115);
   };
 
-  root.querySelectorAll(".opt input[type=\"radio\"]").forEach((inp) => {
+  root.querySelectorAll('.opt input[type="radio"]').forEach((inp) => {
     inp.addEventListener("change", () => {
       const group = inp.closest(".opts");
       if (group) group.querySelectorAll(".opt").forEach((l) => l.classList.remove("is-picked"));
