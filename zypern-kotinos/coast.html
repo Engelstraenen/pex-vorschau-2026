@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Coast 3D · Kotinos Property Consultants Ltd</title>
+<link rel="icon" href="assets/logo/kotinos-logo.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="subpages.css">
+</head>
+<body class="sub coast-page" data-page="coast.html">
+<header class="site-header scrolled">
+<div class="hdr-in">
+<a class="brand" href="index.html" aria-label="Kotinos Property Consultants Ltd"><img src="assets/logo/kotinos-logo.png" alt="Kotinos Property Consultants Ltd"></a>
+<nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html" data-k="n_home">Home</a>
+<a href="properties.html" data-k="n_properties">Properties</a>
+<a href="coast.html" data-k="n_coast" class="active" aria-current="page">Coast 3D</a>
+<a href="about.html" data-k="n_about">About</a>
+<a href="contact.html" data-k="n_contact">Contact</a>
+</nav>
+<div class="hdr-right">
+<div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="en" class="active" aria-pressed="true">EN</button><button type="button" data-lang="el" aria-pressed="false">ΕΛ</button></div>
+<a class="btn btn-solid btn-hdr" href="contact.html" data-i18n="nav.cta">Book viewing</a>
+<button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></div></header>
+<main id="top"><section class="coast-chapter" id="coast">
+    <div class="coast-sticky">
+      <canvas id="coastCanvas" aria-label="Real Southeast Cyprus 3D topography relief"></canvas>
+      <div class="pin-layer" id="pinLayer"></div>
+
+      <div class="coast-head">
+        <p class="coast-eyebrow"><span class="seal-dot"></span><span data-i18n="c3d.eye">Southeast Cyprus · Real SRTM Elevation</span></p>
+        <h1 class="coast-page-title" data-i18n="c3d.title">Coastal Relief</h1>
+      </div>
+
+      <div class="light-toggle" role="group" aria-label="Lighting">
+        <button type="button" class="light-btn active" data-light="morning" data-i18n="c3d.l1">Morning</button>
+        <button type="button" class="light-btn" data-light="dusk" data-i18n="c3d.l2">Dusk</button>
+      </div>
+
+      <div class="coast-foot">
+        <div class="zone-rail" role="group" aria-label="Coastal locations">
+          <button type="button" class="zone-tab active" data-zone="overview" data-i18n="c3d.z0">Overview</button>
+          <button type="button" class="zone-tab" data-zone="kapparis" data-i18n="c3d.z1">Kapparis</button>
+          <button type="button" class="zone-tab" data-zone="pernera" data-i18n="c3d.z2">Pernera</button>
+          <button type="button" class="zone-tab" data-zone="ayianapa" data-i18n="c3d.z3">Ayia Napa</button>
+          <button type="button" class="zone-tab" data-zone="capegreco" data-i18n="c3d.z4">Cape Greco</button>
+        </div>
+
+        <div class="coast-readout">
+          <div class="coast-readout-meta">
+            <span class="coast-readout-zone" id="rZone">Ayia Napa · MLS 7114</span>
+            <span class="coast-readout-title" id="rTitle">5-Bedroom Stone Villa, Ayia Napa</span>
+            <span class="coast-readout-price" id="rPrice">€3,350,000 + VAT</span>
+          </div>
+          <button type="button" class="coast-readout-btn" id="rOpen" data-i18n="c3d.open">Open Dossier</button>
+        </div>
+      </div>
+    <a class="outside-map" href="properties.html?mls=MLS%207026"><span data-k="outside_map">Larnaca, outside the map →</span> MLS 7026</a>
+    </div>
+  </section></main>
+<footer class="site-footer"><div class="wrap ftr-in">
+<a class="ftr-logo" href="index.html" aria-label="Kotinos Property Consultants Ltd"><img src="assets/logo/kotinos-logo.png" alt="Kotinos Property Consultants Ltd"></a>
+<span>Kotinos Property Consultants Ltd · Reg. 556 · Lic. 362/E · 457 Cavo Greco Ave., Paralimni</span>
+<span class="ftr-links"><a href="properties.html" data-k="n_properties">Properties</a><a href="contact.html" data-k="n_contact">Contact</a><a href="legal.html" data-k="legal">Legal</a></span>
+<span>Elevation Data: AWS Open Terrain (SRTM) · Preview noindex</span>
+</div></footer>
+
+<script src="assets/data.js"></script>
+<script src="common.js"></script>
+<script type="module" src="coast3d.js"></script>
+<script src="pages.js"></script>
+
+</body></html>
